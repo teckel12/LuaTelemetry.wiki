@@ -1,13 +1,20 @@
 ### Lua Telemetry Flight Status for INAV/Taranis
 
+#### Setup
 * [Information (readme)](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md)
 * [Download latest release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
 * [Installation instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation)
 * [Upgrade instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade)
+
+#### Information & Settings
 * [Screen description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
 * [Configuration settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
 * [Suggested battery settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)
+
+#### Support
 * [Tips & common problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
+* [Support Issues](https://github.com/iNavFlight/LuaTelemetry/issues?q=is%3Aissue)
 * [Change log (version history)](https://github.com/iNavFlight/LuaTelemetry/blob/master/CHANGES.md)
-- - -
+
+#### Advanced
 * [Install development build](https://github.com/iNavFlight/LuaTelemetry/wiki/Install-Development-Build)
