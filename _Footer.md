@@ -1,4 +1,4 @@
-Lua Telemetry: [Wiki home](https://github.com/iNavFlight/LuaTelemetry/wiki)
+Lua Telemetry: [Home](https://github.com/iNavFlight/LuaTelemetry/wiki)
 | [Readme](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md)
 | [Installation](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation)
 | [Upgrade](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade)
