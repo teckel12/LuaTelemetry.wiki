@@ -6,12 +6,12 @@ FrSky SmartPort(S.Port), D-series, and F.Port telemetry on Taranis QX7, X-Lite, 
 
 #### Taranis QX7 and X-Lite
 
-![sample](assets/iNavQX71.png "launch/pilot-based model orientation and location indicators")
-![sample](assets/iNavQX72.png "Compass-based direction indicator")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavQX71.png "launch/pilot-based model orientation and location indicators")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavQX72.png "Compass-based direction indicator")
 
 #### Taranis X9D, X9D+ and X9E
 
-![sample](assets/iNavX9D.png "View on Taranis X9D, X9D+ and X9E")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavX9D.png "View on Taranis X9D, X9D+ and X9E")
 
 ## Features
 
