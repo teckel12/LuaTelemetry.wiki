@@ -4,4 +4,4 @@ For information on Lua Telemetry, please see the [readme](https://github.com/iNa
 
 For version information see the [change log](https://github.com/iNavFlight/LuaTelemetry/blob/master/CHANGES.md)
 
-Download the [latest release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
+Where can I find the [latest release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
