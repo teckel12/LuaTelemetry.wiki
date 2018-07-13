@@ -1,4 +1,4 @@
-## Setup
+## Installation
 
 #### In INAV Configurator
 
