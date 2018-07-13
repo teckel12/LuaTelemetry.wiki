@@ -6,7 +6,5 @@
 * [Suggested battery settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)
 * [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
 * [Change log (version history)](https://github.com/iNavFlight/LuaTelemetry/blob/master/CHANGES.md)
-
 - - -
-
 * [Install Development Build](https://github.com/iNavFlight/LuaTelemetry/wiki/Installing-Development-Build)
