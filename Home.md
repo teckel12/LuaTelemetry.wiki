@@ -10,11 +10,11 @@
 * [Screen description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
 * [Configuration settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
 * [Suggested battery settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)
+* [Change log (version history)](https://github.com/iNavFlight/LuaTelemetry/blob/master/CHANGES.md)
 
 #### Support
 * [Tips & common problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
 * [Support Issues](https://github.com/iNavFlight/LuaTelemetry/issues?q=is%3Aissue)
-* [Change log (version history)](https://github.com/iNavFlight/LuaTelemetry/blob/master/CHANGES.md)
 
 #### Advanced
 * [Install development build](https://github.com/iNavFlight/LuaTelemetry/wiki/Install-Development-Build)
