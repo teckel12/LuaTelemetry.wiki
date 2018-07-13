@@ -1,1 +1,5 @@
-Welcome to the LuaTelemetry wiki!
+## Welcome to the Lua Telemetry Wiki
+
+For information on Lua Telemetry, please see the [readme](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md)
+
+For version information see the [change log](Https)
