@@ -5,4 +5,4 @@
 * [Screen description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
 * [Configuration Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
 * [Tips](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips)
-
+* [Suggested battery settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)
