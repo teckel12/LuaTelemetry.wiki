@@ -3,3 +3,4 @@
 * [Download latest release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
 * [Download all releases](https://github.com/iNavFlight/LuaTelemetry/releases)
 * [Installation instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation)
+* [Screen description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
