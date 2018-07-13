@@ -1,4 +1,4 @@
-Typically, the development branch of Lua Telemetry is fairly bug free.  For the most part, I add features and test before merging to the development branch.  If there's ever an issue, you can always just roll back to the master branch.
+Typically, the development branch of Lua Telemetry is fairly bug free.  For the most part, I add features and test before merging to the development branch.  If there's ever an issue, you just need to [install the latest release](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade) to roll back.
 
 These instructions are for upgrading from a previous version of Lua Telemetry, not a new install.  If you haven't installed Lua Telemetry yet, please do a [full installation](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation) first before installing the development build.
 
