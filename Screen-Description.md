@@ -1,7 +1,7 @@
 #### Screen Description
 
-![sample](assets/iNavKey.png "Screen description")
-![sample](assets/iNavKeyX9D.png "Screen description for X9D")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKey.png "Screen description")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKeyX9D.png "Screen description for X9D")
 
 * From transmitter's main screen, long hold the `Page` button (down d-pad on X-Lite) to show custom screens, short press `Page` to the iNav screen
 * If you get a `Script panic not enough memory` error when starting Lua Telemetry, please see the [Tips](#tips) section
