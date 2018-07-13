@@ -1,3 +1,4 @@
+Home
 * [Information (readme)](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md)
 * [Download latest release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
 * [Installation instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation)
