@@ -6,4 +6,4 @@ For version information see the [change log](https://github.com/iNavFlight/LuaTe
 
 Where can I find the [latest release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)?
 
-Where can i find [old releases](https://github.com/iNavFlight/LuaTelemetry/releases)?
+Where can i find [all releases](https://github.com/iNavFlight/LuaTelemetry/releases)?
