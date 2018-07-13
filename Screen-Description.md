@@ -1,5 +1,3 @@
-#### Screen Description
-
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKey.png "Screen description")
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKeyX9D.png "Screen description for X9D")
 
