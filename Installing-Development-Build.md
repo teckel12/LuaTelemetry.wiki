@@ -1,6 +1,6 @@
 Typically, the development branch of Lua Telemetry is fairly bug free.  For the most part, I add features and test before merging to the development branch.  If there's ever an issue, you can always just roll back to the master branch.
 
-These instructions are for upgrading from a previous version of Lua Telemetry, not a new install.  If you haven't installed Lua Telemetry yet, please do a [full install](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation) first before installing the development build.
+These instructions are for upgrading from a previous version of Lua Telemetry, not a new install.  If you haven't installed Lua Telemetry yet, please do a [full installation](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation) first before installing the development build.
 
 1. Copy [iNav.lua](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav.lua) - To your transmitter's `\SCRIPTS\TELEMETRY\` folder
 1. Copy [config.luac](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav/config.luac) - To your transmitter's `\SCRIPTS\TELEMETRY\iNav\` folder
