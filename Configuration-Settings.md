@@ -6,7 +6,7 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * Press Enter/dial to select and deselect a menu option
 * Press `Exit` to deselect a menu option or escape the configuration menu
 
-![sample](assets/iNavConfig.png "Configuration menu")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavConfig.png "Configuration menu")
 
 * **Battery View** - Total battery voltage / Cell voltage average (default: Total)
 * **Battery Alert** - All battery alerts on, off or only critical alerts (default: All)
