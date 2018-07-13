@@ -1,5 +1,3 @@
-## Installation
-
 #### In INAV Configurator
 
 1. Setup SmartPort(S.Port), F.Port or D-series telemetry to send to your transmitter - [INAV telemetry docs](https://github.com/iNavFlight/inav/blob/master/docs/Telemetry.md)
