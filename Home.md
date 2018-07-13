@@ -13,4 +13,6 @@
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavX9D.png "View on Taranis X9D, X9D+ and X9E")
 
+- - -
+
 See the menu on the right for detailed documents and Wiki pages.
