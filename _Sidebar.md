@@ -1,5 +1,5 @@
 * [Information (readme)](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md)
 * [Change log (version history)](https://github.com/iNavFlight/LuaTelemetry/blob/master/CHANGES.md)
-* [Latest release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
-* [All releases](https://github.com/iNavFlight/LuaTelemetry/releases)
+* [Download latest release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
+* [Download all releases](https://github.com/iNavFlight/LuaTelemetry/releases)
 * [Setup instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Lua-Telemetry-Setup)
