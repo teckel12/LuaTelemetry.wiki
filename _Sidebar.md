@@ -8,4 +8,5 @@
 * [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
 * [Change log (version history)](https://github.com/iNavFlight/LuaTelemetry/blob/master/CHANGES.md)
 - - -
+* [Upgrade Instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade)
 * [Install Development Build](https://github.com/iNavFlight/LuaTelemetry/wiki/Installing-Development-Build)
