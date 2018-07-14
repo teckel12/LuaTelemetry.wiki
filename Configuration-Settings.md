@@ -14,7 +14,7 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **Fuel Low** - Fuel percentage for low battery warning (default: 30%) [[help](#suggested-battery-settings)]
 * **Fuel Critical** - Fuel percentage for battery critical warning (default: 20%) [[help](#suggested-battery-settings)]
 * **Altitude Alert** - Turn on or off the altitude alert (default: On)
-* **Max Altitude** - Altitude warning starts when over this value (default: 400ft or 120m)
+* **Max Altitude** - Altitude warning starts when over this value (default: 400' or 120m)
 * **Timer** - Show the automatic flight timer, timer1-3 or turn timer off (default: Auto)
 * **Tx Voltage** - Display transmitter voltage as a graph and/or the numerical value (default: Both or Graph)
 * **Rx Voltage** - Turn on or off the receiver voltage in the title (default: On)
