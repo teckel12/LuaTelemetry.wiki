@@ -18,7 +18,7 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **Timer** - Show the automatic flight timer, timer1-3 or turn timer off (default: Auto)
 * **Tx Voltage** - Display transmitter voltage as a graph and/or the numerical value (default: Both or Graph)
 * **Rx Voltage** - Turn on or off the receiver voltage in the title (default: On)
-* **Variometer** - Display or give audio notification of model altitude changes (default: Off)
+* **Variometer** - Variometer (altitude changes) on Display, Beeper, or Voice notification (default: Off)
 * **Vario Steps** - If Variometer is set to Voice, select the altitude steps
 * **Voice Alerts** - All voice alerts on, off or only critical alerts (default: All)
 * **Feedback** - Turn beeper and/or haptic feedback for alerts on or off (default: All)
