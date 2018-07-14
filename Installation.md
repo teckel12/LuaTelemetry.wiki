@@ -14,6 +14,6 @@
 
 #### INAV Lua Telemetry Screen Setup
 
-1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) ZIP file (Note: **NOT** the source code)
+1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
 1. Copy the contents of the ZIP file (both the `iNav.lua` file and `iNav` folder) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
 1. In model setup, page to `DISPLAY`, set desired screen to `Script` and select `iNav`
