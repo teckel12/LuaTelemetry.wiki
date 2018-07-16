@@ -1,4 +1,4 @@
-> **Script panic/Script syntax error, not enough memory error:**
+> **Script panic not enough memory error / Script syntax error not enough memory error:**
 > Be sure you're following the [INAV Lua Telemetry Screen Setup](#inav-lua-telemetry-screen-setup) instructions.
 > If you're still having memory issues, you can free up memory by deleting unused models, turning off OpenTX firmware build options, and removing other Lua Scripts from screens.
 > Keep in mind that a not enough memory error doesn't indicate a problem with Lua Telemetry. It only indicates that your transmitter is out of memory and therefore can't run Lua Telemetry.
