@@ -17,4 +17,4 @@
 * [Support Issues](https://github.com/iNavFlight/LuaTelemetry/issues?q=is%3Aissue)
 
 #### Advanced
-* [Install development build](https://github.com/iNavFlight/LuaTelemetry/wiki/Install-Development-Build)
+* [Upgrade to development build](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build)
