@@ -2,7 +2,7 @@
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKeyX9D.png "Screen description for X9D")
 
 * From transmitter's main screen, long hold the `Page` button (down d-pad on X-Lite) to show custom screens, short press `Page` to the iNav screen
-* If you get a `Script panic not enough memory` error when starting Lua Telemetry, please see the [Tips](#tips) section
+* If you get a `Script panic not enough memory` error when starting Lua Telemetry, please see the [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems) wiki
 * Flashing values indicate a warning (for example: no telemetry, battery low, altitude too high)
 * When not armed you can flip between max/min and current values by using the dial or +/- buttons
 * To flip between compass-based direction and launch/pilot-based orientation and location, use the dial
