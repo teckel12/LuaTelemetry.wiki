@@ -26,6 +26,7 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **HeadFree Fback** - Head free beeper and haptic feedback on or off (default: On)
 * **RSSI Feedback** - RSSI beeper and haptic feedback on or off (default: On)
 * **Speed Sensor** - Speed sensor to use, GPS or (if available) Pitot air speed (default: GPS)
+* **View** - Classic view or pilot view (default: classic)
 * **GPS HDOP View** - View the GPS accuracy (HDOP) as a Graph or Decimal (default: Graph)
 * **GPS Warning** - GPS accuracy (HDOP) to trigger warning (default: > 3.5 HDOP [at least 1 bar])
 * **GPS Coords** - GPS coordinates as decimal or degrees/minutes format (default: Decimal)
