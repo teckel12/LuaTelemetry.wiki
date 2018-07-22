@@ -2,11 +2,11 @@ Typically, the development branch of Lua Telemetry is fairly bug free.  For the 
 
 If you're already running Lua Telemetry, you can upgrade to the development build by following these steps:
 
-* Copy [iNav.lua](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav.lua) - To your transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
-* Copy [config.luac](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav/config.luac),
-[menu.luac](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav/menu.luac),
-[pilot.luac](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav/pilot.luac) &
-[view.luac](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav/view.luac) - To your transmitter's SD card's `\SCRIPTS\TELEMETRY\iNav\` folder
+* Copy [`iNav.lua`](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav.lua) - To your transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
+* Copy [`config.luac`](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav/config.luac),
+[`menu.luac`](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav/menu.luac),
+[`pilot.luac`](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav/pilot.luac) &
+[`view.luac`](https://github.com/iNavFlight/LuaTelemetry/raw/development/dist/iNav/view.luac) - To your transmitter's SD card's `\SCRIPTS\TELEMETRY\iNav\` folder
 
 > These instructions are for upgrading from a previous version of Lua Telemetry.  If you haven't yet installed Lua Telemetry, you'll need to first do a [full installation](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation) and then follow the above instructions.
 
