@@ -1,6 +1,6 @@
 ### Lua Telemetry Flight Status for INAV/Taranis
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavQX71.png "Launch/pilot-based model orientation and location indicators")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavQX71.png "Launch/pilot-based model orientation and location indicators")&nbsp;&nbsp;
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavQX7pilot.png "Pilot view on QX7 and X-Lite")
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavX9Dpilot.png "Pilot view on Taranis X9D, X9D+ and X9E")
