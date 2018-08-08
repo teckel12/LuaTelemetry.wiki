@@ -1,4 +1,4 @@
-#### In INAV Configurator
+#### INAV Configurator Telemetry Setup
 
 1. Setup SmartPort(S.Port), F.Port or D-series telemetry to send to your transmitter - [INAV telemetry docs](https://github.com/iNavFlight/inav/blob/master/docs/Telemetry.md)
 1. If you have an current sensor, in CLI settings set `battery_capacity` to the mAh you want to draw from your battery
@@ -7,7 +7,7 @@
     * If running INAV previous to v1.9.0: `set smartport_fuel_percent = ON` in CLI settings
 1. If using pilot view (glass cockpit) and INAV v2.0+, `set frsky_pitch_roll = ON` in CLI settings for more accurate attitude display
 
-#### From Transmitter
+#### Add Telemetry Sensors to Transmitter
 
 1. With battery connected and **after GPS fix** [discover telemetry sensors](https://www.youtube.com/watch?v=n09q26Gh858) so all telemetry sensors are discovered
 1. Telemetry distance sensor name `0420` (or `0007` with D-series receivers) should be changed to `Dist` and set to the desired unit: `m` or `ft`
@@ -17,8 +17,9 @@
     * Telemetry sensor `0440` (or `0020` with D-series receivers) can be changed to `Roll`
 1. **Don't** change `Tmp1` or `Tmp2` from Celsius to Fahrenheit! They're not temps (used for flight modes and GPS info)
 
-#### INAV Lua Telemetry Screen Setup
+#### Add Lua Telemetry to Transmitter
 
 1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
 1. Copy the contents of the ZIP file (both the `iNav.lua` file and `iNav` folder with contents) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
-1. In model setup, page to `DISPLAY`, set desired screen to `Script` and select `iNav`
+1. In model setup, page to `DISPLAY`
+1. Set desired screen to `Script` and select `iNav`
