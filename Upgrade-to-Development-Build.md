@@ -3,7 +3,7 @@
 Typically, the development branch of Lua Telemetry is fairly bug free.  For the most part, features are added and tested before merging to development.  To upgrade to the development build, use the following instructions:
 
 1. Download [development.zip](https://github.com/iNavFlight/LuaTelemetry/archive/development.zip)
-1. Extract `LuaTelemetry-development.zip`
+1. Open the `LuaTelemetry-development.zip` file
 1. Open the `LuaTelemetry-development` folder and navigate to the `dist` folder
 1. Copy the contents of the `dist` folder (both the `iNav.lua` file and `iNav` folder with contents) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
 
