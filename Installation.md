@@ -26,7 +26,7 @@
 
 #### Using Lua Telemetry
 
-1. From the main screen on your transmitter, long-press `Page`
+1. From the main screen on your transmitter, long-press `Page` (down d-pad on X-Lite)
 1. If Lua Telemetry isn't on your first page, short-press `Page` till Lua Telemetry appears
 1. To change Lua Telemetry configuration, press `Menu` (`Shift` on X-Lite)
 1. It's a good idea to reset telemetry between flights by long-pressing `Enter` and selecting `Reset telemetry`
