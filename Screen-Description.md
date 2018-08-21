@@ -1,3 +1,5 @@
+### Classic View
+
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKey.png "Screen description")
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKeyX9D.png "Screen description for X9D")
 
@@ -10,3 +12,7 @@
 * If model is further than 25 feet away, the launch/pilot-based view will show the direction of the model based on launch/pilot position and orientation (useful to locate a lost model)
 * The script gives voice feedback for flight modes, battery levels and warnings (no need to manually set this up)
 * Voice alerts will play in background even if iNav Lua Telemetry screen is not displayed
+
+### Pilot View (Glass Cockpit)
+
+Todo...
