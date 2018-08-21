@@ -23,3 +23,10 @@
 1. Copy the contents of the ZIP file (both the `iNav.lua` file and `iNav` folder with contents) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
 1. In model setup, page to `DISPLAY`
 1. Set desired screen to `Script` and select `iNav`
+
+#### Using Lua Telemetry
+
+1. From the main screen on your transmitter, long-press `Page`
+1. If Lua Telemetry isn't on your first page, short-press `Page` till Lua Telemetry appears
+1. To change Lua Telemetry configuration, press `Menu`
+1. It's a good idea to reset telemetry between flights by long-pressing `Enter` and selecting `Reset telemetry`
