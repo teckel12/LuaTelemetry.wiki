@@ -4,7 +4,7 @@
 > If you're still having memory issues, you can free up memory by deleting unused models, turning off OpenTX firmware build options, and removing other Lua Scripts from screens.
 > Keep in mind that a not enough memory error doesn't indicate a problem with Lua Telemetry. It only indicates that your transmitter is out of memory and therefore can't run Lua Telemetry.
 > 
-> **NOTE:** If trying to run Betaflight Tx lua script for VTx control, try using the [Taranis VTx](https://github.com/teckel12/Taranis-VTx) port that uses less memory and allows for Lua Telemetry and VTx scripts to run together.
+> **NOTE:** If trying to run Betaflight Tx lua script for VTx control, try using the [Taranis VTx](https://github.com/teckel12/Taranis-VTx) port which uses less memory and allows for Lua Telemetry and VTx scripts to run together.
 
 * Between flights (before armed), long-press Enter/dial and select `Reset telemetry` to reset telemetry values
 * If current sensor isn't present or _battery isn't fully charged when plugged in_, fuel gauge will be based on battery voltage
