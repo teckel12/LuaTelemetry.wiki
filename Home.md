@@ -8,19 +8,20 @@
 
 #### Setup
 * [Information (readme)](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md)
-* [Download latest release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
-* [Installation instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation)
-* [Upgrade instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade)
+* [Download Latest Release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
+* [Installation Instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation)
+* [Upgrade Instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade)
 
 #### Information & Settings
-* [Screen description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
-* [Configuration settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
-* [Suggested battery settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)
-* [Change log (version history)](https://github.com/iNavFlight/LuaTelemetry/blob/master/CHANGES.md)
+* [Screen Description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
+* [Configuration Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
+* [Suggested Battery Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)
+* [Change Log - Release History](https://github.com/iNavFlight/LuaTelemetry/blob/master/CHANGES.md)
 
 #### Support
-* [Tips & common problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
+* [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
 * [Support Issues](https://github.com/iNavFlight/LuaTelemetry/issues?q=is%3Aissue)
 
-#### Advanced
-* [Upgrade to development build](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build)
+#### Other
+* [Upgrade to Development Build](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build)
+* [License](https://github.com/iNavFlight/LuaTelemetry/blob/master/LICENSE)
