@@ -1,10 +1,10 @@
 # Release History
 
-<!--
-## v1.4.1 - 08/22/2018
+## v1.4.1 - 08/25/2018
 
-* 
--->
+* Min/max values after flight added to pilot view
+* For speed reasons, background and widget scripts moved back to core script, something in OpenTX 2.2.2 caused a great slow-down when loading scripts
+
 ## v1.4.0 - 08/21/2018
 
 * Pilot view (glass cockpit) which includes attitude indicator as well as pilot-familiar layout of additional data
