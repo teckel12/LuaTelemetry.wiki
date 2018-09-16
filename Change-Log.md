@@ -1,5 +1,10 @@
 # Release History
 
+## v1.4.2 - 09/16/2018
+
+* Refactored to speed up script (uses a bit more memory as a result however)
+* Config menu now works with X9E transmitter
+
 ## v1.4.1 - 08/25/2018
 
 * Min/max values after flight added to pilot view
