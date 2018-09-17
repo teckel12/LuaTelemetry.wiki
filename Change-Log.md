@@ -4,6 +4,7 @@
 
 * Refactored to speed up script (uses a bit more memory as a result however)
 * Config menu now works with X9E transmitter
+* Resolve battery warnings when no current sensor is present
 * Created compile script to run only on Companion (should keep all files in sync)
 
 ## v1.4.1 - 08/25/2018
