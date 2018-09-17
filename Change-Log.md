@@ -1,6 +1,6 @@
 # Release History
 
-## v1.4.2 - 09/16/2018 (development build)
+## v1.4.2 - 09/17/2018 (development build)
 
 * Refactored to speed up script (uses a bit more memory as a result however)
 * Config menu now works with X9E transmitter
