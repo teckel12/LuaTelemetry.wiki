@@ -3,6 +3,7 @@
 ## v1.4.2 - 09/17/2018 (development build)
 
 * Refactored to speed up script (uses a bit more memory as a result however)
+* Cycle through views by short-pressing 'Enter'
 * Config menu now works with X9E transmitter
 * Resolve battery warnings when no current sensor is present
 * Created compile script to run only on Companion (should keep all files in sync)
