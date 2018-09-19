@@ -1,4 +1,4 @@
-### Currently supported
+### Currently supported (language submissions welcome!)
 * [ ] Czech (cz)
 * [ ] Dutch (nl)
 * [x] English (en)
