@@ -14,7 +14,7 @@
 * [ ] Swedish (se)
 
 ### How to select a supported language
-Lua Telemetry uses the OpenTX settings for multilingual support.  Therefore, to change the voice prompts you set the `Voice Language` setting on the `RADIO SETUP` menu.  For the flight modes and config menu translation, you need to to use OpenTX firmware with the desired Menu Language.  From the OpenTX Companion, go to `Settings` (the gear icon), select the desired `Menu Language`, download firmware, and write firmware to radio.  If language voice files or language translation file doesn't exist, it will default to English.
+Lua Telemetry uses the OpenTX settings for multilingual support.  Therefore, to change the voice prompts you set the `Voice Language` setting on the `RADIO SETUP` menu.  You'll need to cycle power to your transmitter for Lua Telemetry to see the change.  For the flight modes and config menu translation, you need to to use OpenTX firmware with the desired Menu Language.  From the OpenTX Companion, go to `Settings` (the gear icon), select the desired `Menu Language`, download firmware and write firmware to radio.  If language voice files or language translation file doesn't exist, it will default to English.
 
 ### Adding new language
 To add support for one of the above languages, two things are required:
