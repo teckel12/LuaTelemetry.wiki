@@ -1,11 +1,12 @@
 # Release History
 
-## v1.4.2 - 09/17/2018 (development build)
+## v1.4.2 - 09/18/2018 (development build)
 
-* Refactored to speed up script (uses a bit more memory as a result however)
+* Added German language voice files, other languages welcome!
 * Cycle through views by short-pressing 'Enter'
 * Config menu now works with X9E transmitter
 * Resolve battery warnings when no current sensor is present
+* Refactored to speed up script (uses a bit more memory as a result however)
 * Created compile script to run only on Companion (should keep all files in sync)
 
 ## v1.4.1 - 08/25/2018
