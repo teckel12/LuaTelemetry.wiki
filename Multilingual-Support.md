@@ -25,7 +25,7 @@ Lua Telemetry uses the OpenTX settings for multilingual support.  If language vo
 1. Write firmware to radio.
 
 ### Adding new language
-To add support for one of the above languages, two things are required:
+To add support for one of the above languages, follow the following steps:
 
 1. Language voice files need to be created.  Here's is a [list of all the voice files required](https://github.com/iNavFlight/LuaTelemetry/tree/development/dist/iNav/en)
 1. A `lang_XX.lua` language translation file needs to be created.  Here's an example of the German translation file: [lang_de.lua](https://github.com/iNavFlight/LuaTelemetry/blob/development/src/iNav/lang_de.lua) (note the maximum character length notes)
