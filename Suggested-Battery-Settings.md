@@ -16,6 +16,7 @@
 #### In INAV CLI
 
 * `set smartport_fuel_unit = percent`
+* `set report_cell_voltage = OFF` (if set to `ON` Lua Telemetry can't show total battery voltage)
 
 #### In Lua Telemetry
 
