@@ -25,9 +25,10 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **RTH Feedback** - Return to home beeper and haptic feedback on or off (default: On)
 * **HeadFree Fback** - Head free beeper and haptic feedback on or off (default: On)
 * **RSSI Feedback** - RSSI beeper and haptic feedback on or off (default: On)
+* **AH Cntr Feedback** - Hepatic and audio feedback for Alt Hold center throttle position (default: Off)
 * **Speed Sensor** - Speed sensor to use, GPS or (if available) Pitot air speed (default: GPS)
 * **View Mode** - Classic view or pilot view modes (default: Classic)
 * **GPS HDOP View** - View the GPS accuracy (HDOP) as a Graph or Decimal (default: Graph)
 * **GPS Warning** - GPS accuracy (HDOP) to trigger warning (default: > 3.5 HDOP [at least 1 bar])
-* **GPS Coords** - GPS coordinates as decimal or degrees/minutes format (default: Decimal)
+* **GPS Coordinates** - GPS coordinates as decimal or degrees/minutes format (default: Decimal)
 * **GPS** - Not a configuration option, shows the last GPS fix coordinates
