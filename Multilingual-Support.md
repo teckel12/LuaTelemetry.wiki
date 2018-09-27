@@ -1,4 +1,4 @@
-### Currently supported ([language submissions welcome!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support#adding-new-language))
+### Currently supported ([language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support#adding-new-language))
 * [ ] Czech (cz)
 * [ ] Dutch (nl)
 * [x] English (en)
