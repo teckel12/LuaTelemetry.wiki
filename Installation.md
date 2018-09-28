@@ -1,4 +1,4 @@
-#### Intro
+#### Introduction
 
 Don't be too concerned about the length of these instructions. Most has to do with setting up telemetry between INAV and your transmitter.  If you're already sending telemetry, the first few sections will mostly be done.  Also, I've tried to be very descriptive so even a novice could follow along, therefore it's a bit longer as a result.
 
