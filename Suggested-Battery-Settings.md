@@ -1,9 +1,9 @@
-#### Voltage and Current Calibration
+### Voltage and Current Calibration
 
 1. Using a multimeter, calibrate the voltage with the "Voltage Scale" in INAV configurator
 1. If you have a current sensor, make sure you [calibrate it](https://www.youtube.com/watch?v=AWjblvHgjjI)
 
-#### In INAV Configurator
+### In INAV Configurator
 
 * Voltage source to use for alarms and telemetry: **Raw**
 * Number of cells: **0** (0=auto, set if you always use the same cell count)
@@ -15,12 +15,12 @@
 * Warning capacity: **30%** (match "Fuel Low" in Lua Telemetry)
 * Critical capacity: **10%**
 
-#### In INAV CLI
+### In INAV CLI
 
 * `set smartport_fuel_unit = percent`
 * `set report_cell_voltage = OFF` (if set to `ON` Lua Telemetry can't show total battery voltage)
 
-#### In Lua Telemetry
+### In Lua Telemetry
 
 * Cell Low: **3.5V** (match "Warning cell voltage" in INAV)
 * Cell Critical: **3.4V** (match "Minimum cell voltage" in INAV)
