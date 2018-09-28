@@ -1,4 +1,4 @@
-### Global View Description
+### Getting Started
 
 * From transmitter's main screen, long hold the `Page` button (down d-pad on X-Lite) to show custom screens, short press `Page` to the iNav screen
 * If you get a `Script panic not enough memory` error when starting Lua Telemetry, please see the [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems) wiki
