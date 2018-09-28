@@ -1,5 +1,16 @@
 # Release History
 
+## v1.4.2 - 09/28/2018
+
+* New radar view shows model in relationship to home position, can be displayed either as launch/pilot-based or compass-based orientation
+* Added German language voice files, modes, and config menu (thanks @Peschi90). [Other language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
+* New feature gives feedback when altitude hold is activated and throttle position is in neutral hover position (vibrate when entering neutral hover position and beep when exiting)
+* Cycle through views by short-pressing `Enter`
+* Config menu now works with X9E transmitter
+* Resolve battery warnings when no current sensor is present
+* Refactored to speed up script (uses a bit more memory as a result however)
+* Created build script for Companion (should keep all files in sync)
+
 ## v1.4.1 - 08/25/2018
 
 * Min/max values after flight added to pilot view
