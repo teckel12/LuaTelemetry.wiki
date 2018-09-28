@@ -6,8 +6,8 @@
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavQX7pilot.png "Pilot view on QX7 and X-Lite")&nbsp;&nbsp;
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavX9Dpilot.png "Pilot view on Taranis X9D, X9D+ and X9E")
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavQX7radar.png "Radar view on QX7 and X-Lite")&nbsp;&nbsp;
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavX9Dradar.png "Radar view on Taranis X9D, X9D+ and X9E")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavQX7radar.png "Radar view on QX7 and X-Lite")&nbsp;&nbsp;
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavX9Dradar.png "Radar view on Taranis X9D, X9D+ and X9E")
 
 #### Setup
 * [Information (readme)](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md)
