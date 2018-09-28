@@ -1,3 +1,5 @@
+#### Voltage and Current Calibration
+
 1. Using a multimeter, calibrate the voltage with the "Voltage Scale" in INAV configurator
 1. If you have a current sensor, make sure you [calibrate it](https://www.youtube.com/watch?v=AWjblvHgjjI)
 
