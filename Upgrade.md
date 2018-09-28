@@ -1,4 +1,3 @@
-> **Please note:** These instructions are for upgrading from a previous version of Lua Telemetry.  If you haven't yet installed Lua Telemetry, you'll need to first do a [full installation](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation) and then follow these instructions.
 If you're already running Lua Telemetry, you can quickly upgrade to the latest release version by following these two simple steps:
 
 1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
