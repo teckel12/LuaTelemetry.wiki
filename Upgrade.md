@@ -5,4 +5,4 @@ If you're already running Lua Telemetry, you can quickly upgrade to the latest r
 
 And you're ready to go!
 
-**Note:** If using pilot view (glass cockpit) and INAV v2.0+, set `frsky_pitch_roll = ON` in CLI settings for more accurate attitude display
+> **Note:** If using pilot or radar view and INAV v2.0+, `set frsky_pitch_roll = ON` in CLI settings and search for new telemetry sensors for accurate attitude display and pitch angle
