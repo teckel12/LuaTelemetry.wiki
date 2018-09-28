@@ -16,7 +16,7 @@ Don't be too concerned about the length of these instructions. Most has to do wi
 1. With battery connected and **after GPS fix** [discover telemetry sensors](https://www.youtube.com/watch?v=n09q26Gh858) so all telemetry sensors are discovered
 1. Telemetry distance sensor name `0420` (or `0007` with D-series receivers) should be changed to `Dist` and set to the desired unit: `m` or `ft`
 1. The sensors `Dist`, `Alt`, `GAlt` and `Gspd` can be changed to the desired unit: `m` or `ft` / `kmh` or `mph`
-1. If you `set frsky_pitch_roll = ON` you can optionally change the following for clarification:
+1. If you `set frsky_pitch_roll = ON` on INAV v2.0+ (which I suggest) you can optionally change the following for clarification:
     * Telemetry sensor `0430` (or `0008` with D-series receivers) can be changed to `Ptch`
     * Telemetry sensor `0440` (or `0020` with D-series receivers) can be changed to `Roll`
 1. **Don't** change `Tmp1` or `Tmp2` from Celsius to Fahrenheit! They're not temps (used for flight modes and GPS info)
