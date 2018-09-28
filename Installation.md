@@ -9,7 +9,7 @@ Don't be too concerned about the length of these instructions. Most has to do wi
 1. Set the fuel unit to output the percent:
     * If running INAV v1.9.0+: `set smartport_fuel_unit = PERCENT` in CLI settings
     * If running INAV previous to v1.9.0: `set smartport_fuel_percent = ON` in CLI settings
-1. If using pilot view (glass cockpit) or radar view and INAV v2.0+, `set frsky_pitch_roll = ON` in CLI settings for accurate attitude display and pitch angle
+1. If using pilot or radar view and INAV v2.0+, `set frsky_pitch_roll = ON` in CLI settings for accurate attitude display and pitch angle
 
 #### Add Telemetry Sensors to Transmitter
 
