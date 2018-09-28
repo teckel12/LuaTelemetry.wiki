@@ -2,6 +2,8 @@
 
 Don't be too concerned about the length of these instructions. Most has to do with setting up telemetry between INAV and your transmitter.  If you're already sending telemetry, the first few sections will mostly be done.  Also, I've tried to be very descriptive so even a novice could follow along, therefore it's a bit longer as a result.
 
+* For upgrades from a previous version, see the (*much* shorter) [upgrade instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade)
+
 #### INAV Configurator Telemetry Setup
 
 1. Setup SmartPort(S.Port), F.Port or D-series telemetry to send to your transmitter - [INAV telemetry docs](https://github.com/iNavFlight/inav/blob/master/docs/Telemetry.md)
