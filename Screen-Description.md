@@ -7,12 +7,16 @@
 * If you get a `Script panic not enough memory` error when starting Lua Telemetry, please see the [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems) wiki
 * Flashing values indicate a warning (for example: no telemetry, battery low, altitude too high)
 * When not armed you can flip between max/min and current values by using the dial or +/- buttons
-* To flip between compass-based direction and launch/pilot-based orientation and location, use the dial
+* To flip between compass-based direction and launch/pilot-based orientation and location, use the dial or +/- buttons
 * The launch/pilot-based orientation view is useful if model orientation is unknown
 * If model is further than 25 feet away, the launch/pilot-based view will show the direction of the model based on launch/pilot position and orientation (useful to locate a lost model)
 * The script gives voice feedback for flight modes, battery levels and warnings (no need to manually set this up)
 * Voice alerts will play in background even if iNav Lua Telemetry screen is not displayed
 
 ### Pilot View (Glass Cockpit)
+
+Todo...
+
+### Radar View
 
 Todo...
