@@ -10,6 +10,7 @@
 * The script gives voice feedback for flight modes, battery levels and warnings (no need to manually set this up)
 * Voice alerts will play in background even if iNav Lua Telemetry screen is not displayed
 * When not armed you can flip between max/min and current values by using the dial or +/- buttons
+* Short press `Enter` to quickly flip between the views
 
 ### Classic View
 
