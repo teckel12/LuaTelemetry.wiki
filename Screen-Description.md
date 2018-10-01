@@ -14,8 +14,8 @@
 
 ### Classic View
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKey.png "Screen description")
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKeyX9D.png "Screen description for X9D")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKey.png "Classic view screen description")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavKeyX9D.png "Classic view screen description for X9D")
 
 * To flip between compass-based direction and launch/pilot-based orientation and location, use the dial or +/- buttons
 * The launch/pilot-based orientation view is useful if model orientation is unknown
@@ -23,14 +23,13 @@
 
 ### Pilot View (Glass Cockpit)
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavQX7pilot.png "Pilot view on QX7 and X-Lite")&nbsp;&nbsp;
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavX9Dpilot.png "Pilot view on Taranis X9D, X9D+ and X9E")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavPilotKey.png "Pilot view screen description")&nbsp;&nbsp;
 
 Todo...
 
 ### Radar View
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavQX7radar.png "Radar view on QX7 and X-Lite")&nbsp;&nbsp;
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavX9Dradar.png "Radar view on Taranis X9D, X9D+ and X9E")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavQX7radarKey.png "Radar view screen description")&nbsp;&nbsp;
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavX9DradarKey.png "Radar view screen description for X9D")
 
 Todo...
