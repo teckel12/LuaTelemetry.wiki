@@ -25,11 +25,10 @@
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavPilotKey.png "Pilot view screen description")&nbsp;&nbsp;
 
-Todo...
 
 ### Radar View
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavQX7radarKey.png "Radar view screen description")&nbsp;&nbsp;
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavX9DradarKey.png "Radar view screen description for X9D")
 
-Todo...
+* To flip between compass-based and launch/pilot-based orientation and radar, use the dial or +/- buttons
