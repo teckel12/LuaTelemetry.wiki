@@ -14,7 +14,7 @@
 
 ### Classic View
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavKey.png "Classic view screen description")
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavKey.png "Classic view screen description")
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavKeyX9D.png "Classic view screen description for X9D")
 
 * To flip between compass-based direction and launch/pilot-based orientation and location, use the dial or +/- buttons
