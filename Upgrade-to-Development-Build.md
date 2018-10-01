@@ -1,6 +1,10 @@
 > **Please note:** These instructions are for upgrading from a previous version of Lua Telemetry.  If you haven't yet installed Lua Telemetry, you'll need to first do a [full installation](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation) and then follow these instructions.
 
-Typically, the development branch of Lua Telemetry is fairly bug free.  For the most part, features are added and tested before merging to development.  To upgrade to the development build, use the following instructions:
+Typically, the development branch of Lua Telemetry is fairly bug free.  For the most part, features are added and tested before merging to development.  Current status of development branch:
+
+[![Build Status](https://travis-ci.com/iNavFlight/LuaTelemetry.svg?branch=development)](https://travis-ci.com/iNavFlight/LuaTelemetry)
+
+To upgrade to the development build, use the following instructions:
 
 1. Download [development.zip](https://github.com/iNavFlight/LuaTelemetry/archive/development.zip)
 1. Open the `LuaTelemetry-development.zip` file
