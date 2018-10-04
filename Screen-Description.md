@@ -21,12 +21,12 @@
 * The launch/pilot-based orientation view is useful if model orientation is unknown
 * If model is further than 25 feet away, the launch/pilot-based view will show the direction of the model based on launch/pilot position and orientation (useful to locate a lost model)
 
-### Pilot View (Glass Cockpit)
+### Pilot (Glass Cockpit) View
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavPilotKey.png "Pilot view screen description")&nbsp;&nbsp;
 
 
-### Radar View
+### Radar (Map) View
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavQX7radarKey.png "Radar view screen description")&nbsp;&nbsp;
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavX9DradarKey.png "Radar view screen description for X9D")
