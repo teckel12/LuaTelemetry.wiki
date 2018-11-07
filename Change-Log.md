@@ -1,5 +1,13 @@
 # Release History
-
+<!--
+## v1.4.3 - 11/07/2018
+* Added French language support (thanks @d00bld0ze). [Other language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
+* Radar view UI tweaks
+* Pitch added to QX7 display on radar view
+* Heading hold indicator consistent for all views
+* Better rounding for pitch and avoids ugly `-0°`
+* Uses Travis ci for pull request testing and future unit tests
+-->
 ## v1.4.2 - 09/28/2018
 
 * New radar view shows model in relationship to home position, can be displayed either as launch/pilot-based or compass-based orientation
