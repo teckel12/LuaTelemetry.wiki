@@ -2,7 +2,7 @@
 * [ ] Czech (cz)
 * [ ] Dutch (nl)
 * [x] English (en)
-* [ ] French (fr)
+* [x] French (fr)
 * [x] German (de)
 * [ ] Hungarian (hu)
 * [ ] Italian (it)
