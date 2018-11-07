@@ -6,6 +6,7 @@
 * Pitch added to QX7 display on radar view
 * Heading hold indicator consistent for all views
 * Better rounding for pitch and avoids ugly `-0°`
+* Consolidated several complex routines into shared functions
 * Uses Travis ci for pull request testing and future unit tests
 -->
 ## v1.4.2 - 09/28/2018
