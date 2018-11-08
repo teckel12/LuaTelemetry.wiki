@@ -5,6 +5,7 @@
 * Radar view UI tweaks
 * Pitch added to QX7 display on radar view
 * Heading hold indicator consistent for all views
+* Better cell voltage value based on A4 sensor
 * Better rounding for pitch and avoids ugly `-0°`
 * Consolidated several complex routines into shared functions
 * Uses Travis ci for pull request testing and future unit tests
