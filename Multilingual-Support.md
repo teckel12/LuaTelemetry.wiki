@@ -10,7 +10,7 @@
 * [ ] Portuguese (pt)
 * [ ] Russian (ru)
 * [ ] Slovak (sk)
-* [ ] Spanish (es)
+* [x] Spanish (es)
 * [ ] Swedish (se)
 
 ### How to select a supported language
