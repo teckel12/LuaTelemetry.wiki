@@ -1,7 +1,9 @@
 # Release History
 <!--
 ## v1.4.3 - 11/07/2018
-* Added French language support (thanks @d00bld0ze). [Other language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
+* Added French language voice files, modes, and config menu (thanks @d00bld0ze)
+* Added Spanish language voice files, modes, and config menu (thanks @fmartinezo)
+	* [Other language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
 * Radar view UI tweaks
 * Pitch added to QX7 display on radar view
 * Heading hold indicator consistent for all views
