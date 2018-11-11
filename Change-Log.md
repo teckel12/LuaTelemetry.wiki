@@ -4,7 +4,7 @@
 * Added French language voice files, modes and config menu (thanks @d00bld0ze)
 * Added Spanish language voice files, modes and config menu (thanks @fmartinezo)
 	* [Other language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
-* Instead of a single configuration shared by all models, it now uses a unique configuration for each model (be sure folder `iNav/cfg/` exists)
+* Instead of a single configuration shared by all models, it now uses a unique configuration for each model (be sure folder `\SCRIPTS\TELEMETRY\iNav\cfg` exists)
 * Radar view UI tweaks
 * Pitch added to QX7 display on radar view
 * Heading hold indicator consistent for all views
