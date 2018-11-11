@@ -1,8 +1,8 @@
 # Release History
 <!--
 ## v1.4.3 - 11/11/2018
-* Added French language voice files, modes, and config menu (thanks @d00bld0ze)
-* Added Spanish language voice files, modes, and config menu (thanks @fmartinezo)
+* Added French language voice files, modes and config menu (thanks @d00bld0ze)
+* Added Spanish language voice files, modes and config menu (thanks @fmartinezo)
 	* [Other language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
 * Radar view UI tweaks
 * Pitch added to QX7 display on radar view
@@ -15,7 +15,7 @@
 ## v1.4.2 - 09/28/2018
 
 * New radar view shows model in relationship to home position, can be displayed either as launch/pilot-based or compass-based orientation
-* Added German language voice files, modes, and config menu (thanks @Peschi90). [Other language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
+* Added German language voice files, modes and config menu (thanks @Peschi90). [Other language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
 * New feature gives feedback when altitude hold is activated and throttle position is in neutral hover position (vibrate when entering neutral hover position and beep when exiting)
 * Cycle through views by short-pressing `Enter`
 * Config menu now works with X9E transmitter
