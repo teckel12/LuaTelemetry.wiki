@@ -4,6 +4,8 @@ Typically, the development branch of Lua Telemetry is fairly bug free.  For the 
 
 [![Build Status](https://travis-ci.com/iNavFlight/LuaTelemetry.svg?branch=development)](https://travis-ci.com/iNavFlight/LuaTelemetry)
 
+[![Build Status](https://travis-ci.com/iNavFlight/LuaTelemetry.svg?branch=master)](https://travis-ci.com/iNavFlight/LuaTelemetry)
+
 To upgrade to the development build, use the following instructions:
 
 1. Download [LuaTelemetry-development.zip](https://github.com/iNavFlight/LuaTelemetry/archive/development.zip)
