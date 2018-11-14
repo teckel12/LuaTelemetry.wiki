@@ -1,5 +1,7 @@
 ### Lua Telemetry Flight Status for INAV/Taranis
 
+#### [Video of Lua Telemetry](https://youtu.be/YaUgywuT1YM)
+
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavQX7.png "Classic view on QX7 and X-Lite")&nbsp;&nbsp;
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavX9D.png "Classic view on Taranis X9D, X9D+ and X9E")
 
