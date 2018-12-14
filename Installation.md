@@ -26,13 +26,29 @@ Don't be too concerned about the length of these instructions. Most is about set
 ### Add Lua Telemetry to Transmitter
 
 1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
+1. Make sure there's a directory named `TELEMETRY` in the `SCRIPTS` folder.  If not, create the `TELEMETRY` folder
 1. Copy the contents of the ZIP file (`iNav.*` files and `iNav` folder with contents) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
-1. In model setup, page to `DISPLAY`
-1. Set desired screen to `Script` and select `iNav`
+1. On Taranis transmitters:
+    1. In model setup, page to `DISPLAY`
+    1. Set desired screen to `Script` and select `iNav`
+<!--
+1. On Horus transmitters to use as a widget:
+    1. More instructions here...
+-->
 
 ### Using Lua Telemetry
 
+#### On Taranis transmitters:
 1. From the main screen on your transmitter, long-press `Page` (down d-pad on X-Lite)
 1. If Lua Telemetry isn't on your first page, short-press `Page` till Lua Telemetry appears
 1. To change Lua Telemetry configuration, press `Menu` (`Shift` on X-Lite)
-1. It's a good idea to reset telemetry between flights by long-pressing Enter/dial and selecting `Reset telemetry`
+1. It's a good idea to reset telemetry between flights by long-pressing Enter/dial and selecting `Reset telemetry` 
+<!--
+#### On Horus transmitters to run as a one-time script
+1. From the main screen on your transmitter, long-press `SYS`
+1. Short-press `PgUp/Dn` which views the SD card contents on the Transmitter
+1. Locate the iNav script with: `[SCRIPTS]`, `[TELEMETRY]` then `iNav.lua`
+1. Select `Execute` to run the script
+1. To change Lua Telemetry configuration, press `SYS`
+1. It's a good idea to reset telemetry between flights by long-pressing `RTN` and re-executing the `iNav.lua` script
+-->
