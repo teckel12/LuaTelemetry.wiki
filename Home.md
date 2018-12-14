@@ -1,4 +1,4 @@
-### Lua Telemetry Flight Status for INAV/Taranis
+### INAV Lua Telemetry Flight Status for Taranis/Horus Transmitters
 
 #### [Video of Lua Telemetry](https://youtu.be/YaUgywuT1YM)
 
