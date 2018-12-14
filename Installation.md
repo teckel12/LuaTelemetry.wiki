@@ -32,7 +32,7 @@ Don't be too concerned about the length of these instructions. Most is about set
     1. In model setup, page to `DISPLAY`
     1. Set desired screen to `Script` and select `iNav`
 <!--
-1. On Horus transmitters to use as a widget:
+1. On Horus transmitters if you want to use as a widget:
     1. More instructions here...
 -->
 
