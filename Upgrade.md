@@ -3,7 +3,7 @@ If you're already running Lua Telemetry, you can quickly upgrade to the latest r
 1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
 1. Copy the contents of the ZIP file (`iNav.*` files and `iNav` folder with contents) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
 <!--
-1. On Horus transmitters if you want to use as a widget:
+1. On Horus transmitters if using as a widget:
     1. More instructions here...
 -->
 
