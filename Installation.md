@@ -53,7 +53,7 @@ Don't be too concerned about the length of these instructions. Most is about set
     1. Locate the iNav script with: `[SCRIPTS]`, `[TELEMETRY]` then `iNav.lua`
     1. Select `Execute` to run the script
 * Horus as a widget:
-    1. From the main screen on your transmitter, press `PgUp/Dn` to select the desired widget page
+    1. From the main screen on your transmitter, press `PgUp/Dn` to select the iNav widget
 
 ### Tips
 
