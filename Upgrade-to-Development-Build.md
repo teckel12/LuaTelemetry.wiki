@@ -10,9 +10,6 @@ To upgrade to the development build, use the following instructions:
 1. Open the `LuaTelemetry-development.zip` file
 1. Open the `LuaTelemetry-development` folder and navigate to the `dist` folder
 1. Copy the contents of the `dist` folder (`iNav.*` files and `iNav` folder with contents) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
-<!--
-1. On Horus transmitters if using as a widget:
-    1. More instructions here...
--->
+1. If using as a widget on Horus transmitters, copy the ZIP file's `horus\iNav` folder to the transmitter's SD card's `\SCRIPTS\WIDGETS\` folder
 
 You'll also sometimes need the latest INAV build to go along with the development branch of Lua Telemetry.  So it's also a good idea to [upgrade INAV](https://github.com/iNavFlight/inav/releases) to the latest release.  If there's ever an issue, you can roll back to the latest release by following the [upgrade](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade) instructions.
