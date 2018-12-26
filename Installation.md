@@ -28,7 +28,7 @@ Don't be too concerned about the length of these instructions. Most is about set
 1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
 1. Make sure there's a directory named `TELEMETRY` in the `SCRIPTS` folder.  If not, create the `TELEMETRY` folder
 1. Copy the contents of the ZIP file (`iNav.*` files and `iNav` folder with contents) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
-1. To use as a widget on Horus, copy the ZIP file's `horus\iNav` folder to the transmitter's SD card's `\SCRIPTS\WIDGETS\` folder
+1. To use as a widget on Horus transmitters, copy the ZIP file's `horus\iNav` folder to the transmitter's SD card's `\SCRIPTS\WIDGETS\` folder
 
 ### Setting up Lua Telemetry
 
