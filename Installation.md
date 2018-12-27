@@ -30,8 +30,6 @@ Don't be too concerned about the length of these instructions. Most is about set
 1. Copy the contents of the ZIP file (`iNav.*` files and `iNav` folder with contents) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
 1. For Taranis transmitters: In model setup, page to `DISPLAY`, set desired screen to `Script` and select `iNav`
 
-> To use as a widget on Horus transmitters, see the Wiki: [Installation - Horus Widget](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation:-Horus-Widget)
-
 ### Using Lua Telemetry
 
 * Taranis:
@@ -42,6 +40,8 @@ Don't be too concerned about the length of these instructions. Most is about set
     1. Short-press `PgUp/Dn` which views the SD card contents on the Transmitter
     1. Locate the iNav script with: `[SCRIPTS]`, `[TELEMETRY]` then `iNav.lua`
     1. Select `Execute` to run the script
+
+> To use as a widget on Horus transmitters, see the Wiki: [Installation - Horus Widget](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation:-Horus-Widget)
 
 ### Controls
 
