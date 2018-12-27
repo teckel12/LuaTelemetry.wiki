@@ -38,7 +38,7 @@ Don't be too concerned about the length of these instructions. Most is about set
 * Horus as one-time script:
     1. From the main screen on your transmitter, long-press `SYS`
     1. Short-press `PgUp/Dn` which views the SD card contents on the Transmitter
-    1. Locate the iNav script with: `[SCRIPTS]`, `[TELEMETRY]` then `iNav.lua`
+    1. Locate the iNav script by selecting: `[SCRIPTS]`, `[TELEMETRY]` then `iNav.lua`
     1. Select `Execute` to run the script
 
 > To use as a widget on Horus transmitters, see the Wiki: [Installation - Horus Widget](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation:-Horus-Widget)
