@@ -11,4 +11,4 @@
 
 ### Using Lua Telemetry Widget
 
-From the main screen on your transmitter, press `PgUp/Dn` to select the iNav widget
+* From the main screen on your transmitter, press `PgUp/Dn` to select the iNav widget
