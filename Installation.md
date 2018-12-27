@@ -41,7 +41,7 @@ Don't be too concerned about the length of these instructions. Most is about set
     1. Locate the iNav script by selecting: `[SCRIPTS]`, `[TELEMETRY]` then `iNav.lua`
     1. Select `Execute` to run the script
 
-> To use as a widget on Horus transmitters, see the [Installation: Horus Widget](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation:-Horus-Widget)
+> To use as a widget on Horus transmitters, see [Installation: Horus Widget](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation:-Horus-Widget)
 
 ### Controls
 
