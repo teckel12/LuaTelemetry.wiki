@@ -28,19 +28,9 @@ Don't be too concerned about the length of these instructions. Most is about set
 1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
 1. Make sure there's a directory named `TELEMETRY` in the `SCRIPTS` folder.  If not, create the `TELEMETRY` folder
 1. Copy the contents of the ZIP file (`iNav.*` files and `iNav` folder with contents) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
-1. To use as a widget on Horus transmitters, copy the ZIP file's `horus\iNav` folder to the transmitter's SD card's `\SCRIPTS\WIDGETS\` folder
+1. For Taranis transmitters: In model setup, page to `DISPLAY`, set desired screen to `Script` and select `iNav`
 
-### Setting up Lua Telemetry
-
-* Taranis:
-    1. In model setup, page to `DISPLAY`
-    1. Set desired screen to `Script` and select `iNav`
-* Horus as widget:
-    1. For the desired view, make `Layout` full screen
-    1. Turn off `Top bar` & `Sliders+Trims` and select `Setup widgets`
-    1. Long-press `Enter` and `Select widget`
-    1. Scroll to the `iNav` widget and press `Enter`
-    1. `RTN` to exit
+> To use as a widget on Horus transmitters, see the Wiki: [Installation - Horus Widget](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation-HorusWidget)
 
 ### Using Lua Telemetry
 
@@ -52,10 +42,8 @@ Don't be too concerned about the length of these instructions. Most is about set
     1. Short-press `PgUp/Dn` which views the SD card contents on the Transmitter
     1. Locate the iNav script with: `[SCRIPTS]`, `[TELEMETRY]` then `iNav.lua`
     1. Select `Execute` to run the script
-* Horus as a widget:
-    1. From the main screen on your transmitter, press `PgUp/Dn` to select the iNav widget
 
-### Tips
+### Controls
 
-1. To change Lua Telemetry configuration, press `Menu` (`Shift` on X-Lite, `SYS` or Horus)
-1. It's a good idea to reset telemetry between flights by long-pressing Enter/dial and selecting `Reset telemetry` 
+* To change Lua Telemetry configuration, press `Menu` (`Shift` on X-Lite, `SYS` or Horus)
+* It's a good idea to reset telemetry between flights by long-pressing Enter/dial and selecting `Reset telemetry` 
