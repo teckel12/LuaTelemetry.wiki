@@ -13,9 +13,4 @@
 
 * From the main screen on your transmitter, press `PgUp/Dn` to select the iNav widget
 * Accessing the config menu from the widget (must be unarmed):
-    * Leaving the right stick in the center, move the left stick to the upper right, this will enter the config menu
-    * Scroll through the menu options with vertical movements of the right stick
-    * To select a menu option, move the right stick to the far right
-    * To change the menu option values, vertically use the right stick
-    * To unselect a menu option or exit, move the right stick to the left
-    * While scrolling or changing a value, small vertical movements of the right stick move one step, moving to the very top or bottom will scroll quickly
+![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavConfigHorus.png "Horus config menu")
