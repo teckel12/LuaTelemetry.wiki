@@ -2,7 +2,7 @@ Press the `Menu` button (`Shift` on X-Lite, `SYS` or Horus) to display the confi
 
 * Use the dial or +/- buttons to cycle through the menu or select the desired setting
 * Press Enter/dial to select and deselect a menu option
-* Press `Exit` to deselect a menu option or escape the configuration menu
+* Press `Exit` or `RTN` to deselect a menu option or escape the configuration menu
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavConfig.png "Configuration menu")
 
