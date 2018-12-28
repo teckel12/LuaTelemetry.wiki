@@ -1,4 +1,4 @@
-Press the `Menu` button (`Shift` on X-Lite) to display the configuration options menu:
+Press the `Menu` button (`Shift` on X-Lite, `SYS` or Horus) to display the configuration options menu:
 
 * Use the dial or +/- buttons to cycle through the menu or select the desired setting
 * Press Enter/dial to select and deselect a menu option
