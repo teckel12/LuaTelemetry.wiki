@@ -1,6 +1,6 @@
 # Release History
 <!--
-## v1.5.0 - 12/27/2018
+## v1.5.0 - 12/28/2018
 * Added support for Horus transmitters
 * Updated Spanish voice files
 * Fixed km/h in radar view
