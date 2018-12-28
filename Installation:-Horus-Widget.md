@@ -17,6 +17,5 @@
     * Scroll through the menu options with vertical movements of the right stick
     * To select a menu option, move the right stick to the far right
     * To change the menu option values, vertically use the right stick
-    * To unselect a menu option, move the right stick to the left
-    * To exit the config menu, move the right stick to the far left
+    * To unselect a menu option or exit, move the right stick to the left
     * While scrolling or changing a value, small vertical movements of the right stick move one step, moving to the very top or bottom will scroll quickly
