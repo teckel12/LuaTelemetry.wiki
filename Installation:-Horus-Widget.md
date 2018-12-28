@@ -12,5 +12,5 @@
 ### Using Lua Telemetry Widget
 
 * From the main screen on your transmitter, press `PgUp/Dn` to select the iNav widget
-* Accessing the config menu from the widget (must be unarmed):
+* Using the config menu from the widget (must be unarmed):
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavConfigHorus.png "Horus config menu")
