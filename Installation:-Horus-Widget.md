@@ -12,3 +12,10 @@
 ### Using Lua Telemetry Widget
 
 * From the main screen on your transmitter, press `PgUp/Dn` to select the iNav widget
+* Accessing the config menu from the widget (must be unarmed):
+    * Leaving the right stick in the center, move the left stick to the upper right, this will enter the config menu
+    * Scroll through the menu options with vertical movements of the right stick
+    * To select a menu option, move the right stick to the right
+    * To change the menu option values, use the right stick vertically
+    * To unselect a menu option, move the right stick to the left
+    * To exit the config menu, move the left stick to the upper left.
