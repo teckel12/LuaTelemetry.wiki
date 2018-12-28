@@ -1,4 +1,4 @@
-> **Notice**: Widget support is experimental, it's suggested to run as a one-time script.  Before you can use Lua Telemetry as a widget on Horus transmitters, you'll need to setup and install using the [Install](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation) instructions.
+> Before you can use Lua Telemetry as a widget on Horus transmitters, you'll need to setup and install using the [Install](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation) instructions.
 
 ### Add and Setup Widget
 
