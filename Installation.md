@@ -26,8 +26,7 @@ Don't be too concerned about the length of these instructions. Most is about set
 ### Add Lua Telemetry to Transmitter
 
 1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
-1. Make sure there's a directory named `TELEMETRY` in the `SCRIPTS` folder.  If not, create the `TELEMETRY` folder
-1. Copy the contents of the ZIP file (`iNav.*` files and `iNav` folder with contents) to the transmitter's SD card's `\SCRIPTS\TELEMETRY\` folder
+1. Copy the contents of the ZIP file (`SCRIPTS` and `WIDGETS` folders) to the transmitter's SD card's root
 1. For Taranis transmitters: In model setup, page to `DISPLAY`, set desired screen to `Script` and select `iNav`
 
 ### Using Lua Telemetry
