@@ -8,7 +8,7 @@
 1. Select `Setup widgets`
 1. Press `Enter` till a menu appears and select `Select widget`
 1. Scroll to the `iNav` widget and press `Enter`
-1. Optionally, long-press `Enter`, select `Widget settings` where you can enable `Restore` (to restore your theme's colors) and set your theme's `Text` and `Warning` (colors)
+1. Optionally, long-press `Enter`, select `Widget settings` where you can enable `Restore` (to restore your theme's colors) and set your theme's `Text` color and `Warning` color
 1. Press `RTN` several times to exit
 
 ### Using Lua Telemetry Widget
