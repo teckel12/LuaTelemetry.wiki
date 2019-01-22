@@ -15,7 +15,7 @@
 * Warning capacity: **30%** (match "Fuel Low" in Lua Telemetry)
 * Critical capacity: **10%**
 
-### In INAV CLI
+### In INAV CLI (only for FrSky telemetry)
 
 * `set smartport_fuel_unit = percent`
 * `set report_cell_voltage = OFF` (if set to `ON` Lua Telemetry can't show total battery voltage)
@@ -24,6 +24,6 @@
 
 * Cell Low: **3.5V** (match "Warning cell voltage" in INAV)
 * Cell Critical: **3.4V** (match "Minimum cell voltage" in INAV)
-* Fuel Unit: **Percent**
-* Fuel Low: **30%** (match "Warning capacity" in INAV)
-* Fuel Critical: **20%**
+* Fuel Unit: **Percent** (not available for Crossfire)
+* Fuel Low: **30%** (match "Warning capacity" in INAV, not available for Crossfire)
+* Fuel Critical: **20%** (not available for Crossfire)
