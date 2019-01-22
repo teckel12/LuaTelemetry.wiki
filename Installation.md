@@ -25,7 +25,7 @@ Don't be too concerned about the length of these instructions. Much is about set
         * Telemetry sensor `0440` (or `0020` with D-series receivers) can be changed to `Roll`
     1. **Don't** change `Tmp1` or `Tmp2` from Celsius to Fahrenheit! They're not temps (used for flight modes and GPS info)
 
-### Install Lua Telemetry on Transmitter
+### Install/Setup Lua Telemetry on Transmitter
 
 1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
 1. Copy the contents of the ZIP file (`SCRIPTS` and `WIDGETS` folders) to the transmitter's SD card's root
