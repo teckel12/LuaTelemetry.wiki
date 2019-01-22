@@ -1,12 +1,12 @@
-### Taranis or Horus as a one-time script
+### Taranis
 
-Press the `Menu` button (`Shift` on X-Lite, `SYS` or Horus) to display the configuration options menu:
+Press the `Menu` button (`Shift` on X-Lite) to display the configuration options menu:
 
 * Use the dial or +/- buttons to cycle through the menu or select the desired setting
 * Press Enter/dial to select and deselect a menu option
 * Press `Exit` or `RTN` to deselect a menu option or escape the configuration menu
 
-### Horus running as a widget
+### Horus as a widget
 
 Must be unarmed to access the config menu when running as a Horus widget
 
