@@ -16,6 +16,8 @@ Must be unarmed to access the config menu when running as a Horus widget
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavConfig.png "Configuration menu")
 
+> Options without selections have either been disabled by other settings or are not available on your transmitter/receiver
+
 * **Battery View** - Total battery voltage / Cell voltage average (default: Total)
 * **Battery Alert** - All battery alerts on, off or only critical alerts (default: All)
 * **Cell Low** - Cell voltage for low battery warning (default: 3.5V) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
