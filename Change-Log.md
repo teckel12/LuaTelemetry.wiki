@@ -1,7 +1,7 @@
 # Release History
 
 ## v1.5.1 - 01/04/2018
-* Fixed draw error and HDOP graph on QX7
+* Fixed draw error and HDOP graph on Q X7
 * Fixed setting `View Mode` and `GPS HDOP View` on Taranis
 * Restore color options fixed on Horus widget
 * Warning message when not a full-screen widget on Horus
