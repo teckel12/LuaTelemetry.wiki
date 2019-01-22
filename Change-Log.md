@@ -1,5 +1,12 @@
 # Release History
 
+## v1.5.1 - 01/04/2018
+* Fixed draw error and HDOP graph on QX7
+* Fixed setting `View Mode` and `GPS HDOP View` on Taranis
+* Restore color options fixed on Horus widget
+* Warning message when not a full-screen widget on Horus
+* Changed Horus widget option names to fit within 10 character limit
+
 ## v1.5.0 - 12/29/2018
 * Added support for Horus transmitters
 * Updated Spanish voice files
