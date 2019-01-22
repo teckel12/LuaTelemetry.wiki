@@ -1,5 +1,12 @@
 # Release History
 
+<!--
+## v1.6.0 - 01/21/2018
+* Adds Crossfire support (requires INAV v2.1.0)
+* Horus: Enhanced display speed (up to 40% faster)
+* Horus: Script variables initialize on flight/telemetry reset
+-->
+
 ## v1.5.1 - 01/04/2018
 * Fixed draw error and HDOP graph on Q X7
 * Fixed setting `View Mode` and `GPS HDOP View` on Taranis
