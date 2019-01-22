@@ -50,7 +50,6 @@ Don't be too concerned about the length of these instructions. The first two sec
     1. If Lua Telemetry isn't on your first page, short-press `Page` to the Lua Telemetry screen
 * Horus:
     1. From the main screen on your transmitter, press `PgUp/Dn` to the Lua Telemetry view
-
-### Controls
-
-* It's a good idea to reset telemetry between flights by long-pressing Enter/dial and selecting `Reset telemetry`
+* [Screen Description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
+* [Configuration Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
+* [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
