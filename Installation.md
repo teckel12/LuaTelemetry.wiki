@@ -6,7 +6,7 @@ Don't be too concerned about the length of these instructions. The first two sec
 
 ### INAV Configurator Telemetry Setup
 
-1. Setup SmartPort(S.Port), F.Port, D-series, or Crossfire telemetry to send to your transmitter - [INAV telemetry docs](https://github.com/iNavFlight/inav/blob/master/docs/Telemetry.md)
+1. Setup SmartPort(S.Port), F.Port, D-series, or Crossfire telemetry to send to your transmitter: [INAV telemetry docs](https://github.com/iNavFlight/inav/blob/master/docs/Telemetry.md)
 1. FrSky receivers (skip for TBS Crossfire):
     1. If you have an current sensor, in CLI settings set `battery_capacity` to the mAh you want to draw from your battery
     1. Set the fuel unit to output the percent:
