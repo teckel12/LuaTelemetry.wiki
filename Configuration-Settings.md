@@ -16,7 +16,7 @@ Must be unarmed to access the config menu when running as a Horus widget
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavConfig.png "Configuration menu")
 
-> Options without selections have either been disabled by other settings or are not available on your transmitter/receiver
+> Options without selections have either been disabled by another option setting or are not available on your transmitter/receiver
 
 * **Battery View** - Total battery voltage / Cell voltage average (default: Total)
 * **Battery Alert** - All battery alerts on, off or only critical alerts (default: All)
