@@ -6,7 +6,7 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * Press Enter/dial to select and deselect a menu option
 * Press `Exit` or `RTN` to deselect a menu option or escape the configuration menu
 
-### Horus as a widget
+### Horus
 
 Must be unarmed to access the config menu when running as a Horus widget
 
