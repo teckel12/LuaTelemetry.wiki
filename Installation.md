@@ -33,7 +33,6 @@ Don't be too concerned about the length of these instructions. The first two sec
         1. In model setup, page to `DISPLAY`
         1. Set desired screen to `Script`
         1. Select `iNav`
-        1. Press `EXIT` a few times to exit
     * Horus:
         1. Long-press `TELE` to access the user interface/views layout
         1. Select the desired view (or create a new one)
@@ -42,7 +41,7 @@ Don't be too concerned about the length of these instructions. The first two sec
         1. Press `Enter` till a menu appears and select `Select widget`
         1. Scroll to the `iNav` widget and press `Enter`
         1. Optionally (while still selecting the `iNAV` script), long-press `Enter`, select `Widget settings` where you can enable `Restore` (to restore your theme's colors) and set your theme's `Text` color and `Warning` color
-        1. Press `RTN` several times to exit
+1. Press `EXIT` or `RTN` several times to exit
 
 ### Using Lua Telemetry
 
