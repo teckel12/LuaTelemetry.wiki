@@ -8,7 +8,8 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 
 ### Horus
 
-Must be unarmed to access the config menu when running as a Horus widget
+* Must be unarmed to access the config menu when running as a Horus widget
+* Use the following stick controls to navigate the config menu:
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavConfigHorus.png "Horus config menu")
 
