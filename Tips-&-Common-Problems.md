@@ -6,11 +6,11 @@
 > 
 > **NOTE:** If trying to run Betaflight Tx lua script for VTx control, try using the [Taranis VTx](https://github.com/teckel12/Taranis-VTx) port which uses less memory and allows for Lua Telemetry and VTx scripts to run together.
 
-* If you have any issue, first make sure you're using the release version 2.2.2 of OpenTX. There's some bugs in pre-release and release candidate versions that cause Lua Telemetry to crash.
+* If you have any issues, first make sure you're using the release version 2.2.2 of OpenTX. There's some bugs in pre-release and release candidate versions that cause Lua Telemetry to crash.
 * Between flights (before armed), long-press Enter/dial and select `Reset telemetry` to reset telemetry values
 * If current sensor isn't present or _battery isn't fully charged when plugged in_, fuel gauge will be based on battery voltage
 * If fuel gauge isn't shown or accurate, be sure you've set CLI values `smartport_fuel_unit = percent` and `battery_capacity` correctly. Also, current sensor settings in the configurator need to be calibrated for proper amperage and fuel % data
-* If using pilot or radar view and INAV v2.0+, `set frsky_pitch_roll = ON` in CLI settings and search for new telemetry sensors for accurate attitude display and pitch angle
+* If using pilot or radar view, INAV v2.0.0+, and FrSky telemetry, `set frsky_pitch_roll = ON` in CLI settings and search for new telemetry sensors for accurate attitude display and pitch angle
 * Uses transmitter settings for RSSI warning/critical levels for bar gauge range and audio/haptic warnings
 * Uses transmitter settings for transmitter voltage min/max for battery bar gauge in screen title
 * If you change a telemetry sensor's unit (for example m to ft), power cycle the transmitter to see changes
