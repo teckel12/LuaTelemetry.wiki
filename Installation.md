@@ -1,6 +1,6 @@
 ### Introduction
 
-Don't be too concerned about the length of these instructions. Much is about setting up telemetry between INAV and your transmitter.  If you're already sending telemetry, the first few sections will mostly be done.  Also, the instructions are for multiple transmitters and telemetry protocols.  I've also tried to be very descriptive so even a novice could follow along. Therefore, it's a bit verbose but proceeds quickly.
+Don't be too concerned about the length of these instructions. Much is about setting up telemetry between INAV and your transmitter which for many is mostly complete already.  Also, the instructions are for multiple transmitters and telemetry protocols.  I've also tried to be very descriptive so even a novice could follow along. Therefore, it's a bit verbose but proceeds quickly.
 
 > For upgrades from a previous version, see the (*much* shorter) [upgrade instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade)
 
