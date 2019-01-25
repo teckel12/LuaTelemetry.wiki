@@ -24,6 +24,7 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **Cell Low** - Cell voltage for low battery warning (default: 3.5V) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
 * **Cell Critical** - Cell voltage for battery critical warning (default: 3.4V) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
 * **Fuel Unit** - Match to INAV CLI value `smartport_fuel_unit` (default: Percent) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
+* **Battery Capacity** - Set the battery capacity for Crossfire (default: 1500mAh)
 * **Fuel Low** - Fuel percentage for low battery warning (default: 30%) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
 * **Fuel Critical** - Fuel percentage for battery critical warning (default: 20%) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
 * **Altitude Alert** - Turn on or off the altitude alert (default: On)
