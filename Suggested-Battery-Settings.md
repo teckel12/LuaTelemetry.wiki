@@ -24,6 +24,6 @@
 
 * Cell Low: **3.5V** (match "Warning cell voltage" in INAV)
 * Cell Critical: **3.4V** (match "Minimum cell voltage" in INAV)
-* Fuel Unit: **Percent** (not available for Crossfire)
-* Fuel Low: **30%** (match "Warning capacity" in INAV, not available for Crossfire)
-* Fuel Critical: **20%** (not available for Crossfire)
+* Fuel Unit: **Percent**
+* Fuel Low: **30%** (match "Warning capacity" in INAV)
+* Fuel Critical: **20%**
