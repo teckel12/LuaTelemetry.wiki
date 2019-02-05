@@ -17,7 +17,7 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavConfig.png "Configuration menu")
 
-> Options without selections have either been disabled by another option setting or are not available on your transmitter/receiver
+> Options without selections have either been disabled by another option setting or are not available on your transmitter or telemetry protocol
 
 * **Battery View** - Total battery voltage / Cell voltage average (default: Total)
 * **Battery Alert** - All battery alerts on, off or only critical alerts (default: All)
