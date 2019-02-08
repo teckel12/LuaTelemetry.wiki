@@ -1,4 +1,4 @@
-> "**Script panic not enough memory**" or "**Script syntax error not enough memory**" errors:
+> "**Script syntax error**", "**attempt to call a nil value**", "**Script panic not enough memory**", "**Script syntax error not enough memory**" errors:
 >
 > Be sure you're following the [INAV Lua Telemetry Screen Setup](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation#inav-lua-telemetry-screen-setup) instructions.
 > If you're still having memory issues, you can free up memory by deleting unused models, turning off OpenTX firmware build options, and removing other Lua Scripts from screens.
