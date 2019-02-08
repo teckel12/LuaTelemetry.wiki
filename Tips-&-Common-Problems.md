@@ -1,12 +1,20 @@
-> "**Script syntax error**", "**attempt to call a nil value**", "**Script panic not enough memory**", "**Script syntax error not enough memory**" errors:
->
-> Be sure you're following the [INAV Lua Telemetry Screen Setup](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation#inav-lua-telemetry-screen-setup) instructions.
-> If you're still having memory issues, you can free up memory by deleting unused models, turning off OpenTX firmware build options, and removing other Lua Scripts from screens.
-> Keep in mind that a not enough memory error doesn't indicate a problem with Lua Telemetry. It only indicates that your transmitter is out of memory and therefore can't run Lua Telemetry.
-> 
-> **NOTE:** If trying to run Betaflight Tx lua script for VTx control, try using the [Taranis VTx](https://github.com/teckel12/Taranis-VTx) port which uses less memory and allows for Lua Telemetry and VTx scripts to run together.
+### Common Errors
 
-* If you have any issues, first make sure you're using the release version 2.2.2 of OpenTX. There's some bugs in pre-release and release candidate versions that cause Lua Telemetry to crash.
+* Script syntax error
+* attempt to call a nil value
+* Script panic not enough memory
+* Script syntax error not enough memory
+
+### Solutions
+
+1. Be sure you're following the [INAV Lua Telemetry Screen Setup](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation#inav-lua-telemetry-screen-setup) instructions
+2. If you're still getting the above errors, it's probably due to a lack of memory available on your transmitter (very common on Taranis). You can free up memory by removing other Lua Scripts from other screens, deleting unused models or turning off OpenTX firmware build options
+
+> **NOTE:** If trying to run Betaflight Tx lua script for VTx control, try using my [VTx Lua Script](https://github.com/teckel12/VTx) fork which uses less memory and therefore can allow for Lua Telemetry and VTx Lua Script to run together.
+
+### Tips
+
+* If you have any issues, first make sure you're using the release version 2.2.2 of OpenTX. There's some bugs in pre-release and release candidate versions that cause Lua Telemetry to crash
 * Between flights (before armed), long-press Enter/dial and select `Reset telemetry` to reset telemetry values
 * If current sensor isn't present or _battery isn't fully charged when plugged in_, fuel gauge will be based on battery voltage
 * If fuel gauge isn't shown or accurate, be sure you've set CLI values `smartport_fuel_unit = percent` and `battery_capacity` correctly. Also, current sensor settings in the configurator need to be calibrated for proper amperage and fuel % data (not applicable to Crossfire)
