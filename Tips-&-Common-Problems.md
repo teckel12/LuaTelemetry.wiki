@@ -7,7 +7,7 @@
 
 ### Solutions
 
-1. Be sure you're following the [INAV Lua Telemetry Screen Setup](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation#installsetup-lua-telemetry-on-transmitter) instructions
+1. Be sure you're following the [Install/Setup Lua Telemetry on Transmitter](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation#installsetup-lua-telemetry-on-transmitter) instructions
 1. If you're still getting the above errors, it's probably due to a lack of memory available on your transmitter (very common on Taranis). You can free up memory by removing other Lua Scripts from other screens, deleting unused models or turning off OpenTX firmware build options
 
 > **NOTE:** If trying to run Betaflight Tx lua script for VTx control, try using my [VTx Lua Script](https://github.com/teckel12/VTx) fork which uses less memory and therefore can allow for Lua Telemetry and VTx Lua Script to run together.
