@@ -25,4 +25,5 @@
 ## Other
 * [Upgrade to Development Build](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build)
 * [Multilingual Support](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
-* [Special Thanks](https://github.com/iNavFlight/LuaTelemetry/tree/development#special-thanks)* [License](https://github.com/iNavFlight/LuaTelemetry/blob/master/LICENSE)
+* [Special Thanks](https://github.com/iNavFlight/LuaTelemetry/tree/development#special-thanks)
+* [License](https://github.com/iNavFlight/LuaTelemetry/blob/master/LICENSE)
