@@ -1,26 +1,28 @@
-### Common Taranis Errors
+## Common Taranis Errors
 
 * Script syntax error
 * attempt to call a nil value
 * Script panic not enough memory
 * Script syntax error not enough memory
 
-#### Solutions
+#### Solution
 
-1. Be sure you're following the [Install/Setup Lua Telemetry on Transmitter](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation#installsetup-lua-telemetry-on-transmitter) instructions
-1. If you're still getting the above errors, it's probably due to a lack of memory available on your transmitter (very common on Taranis). You can free up memory by removing other Lua Scripts from other screens, deleting unused models or turning off OpenTX firmware build options. Be sure to reboot your controller to free up memory after making a change.
+* Be sure you're following the [Install/Setup Lua Telemetry on Transmitter](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation#installsetup-lua-telemetry-on-transmitter) instructions
+* If you're still getting the above errors, it's probably due to a lack of memory available on your transmitter (very common on Taranis). You can free up memory by removing other Lua Scripts from other screens, deleting unused models or turning off OpenTX firmware build options. Be sure to reboot your controller to free up memory after making a change.
 
 > **NOTE:** If trying to run Betaflight Tx lua script for VTx control, try using my [VTx Lua Script](https://github.com/teckel12/VTx) fork which uses less memory and therefore can allow for Lua Telemetry and VTx Lua Script to run together.
 
-### Common Horus Problem
+## Common Horus Errors
 
 * **disabled** error on widget
 
 #### Solution
 
-This is a generic error the Horus gives when a widget miabehaves in any way. Typically with Lua Telemetry, it only happens at setup when the display isn't set to full-screen. Once the Lua Telemetry widget is set to full-screen, reboot the transmitter and the error should go away.
+* This is a generic error the Horus returns when a widget misbehaves in any way
+* Typically with Lua Telemetry, this error only happens during initial setup when the widget view layout isn't full screen or the top bar and sliders+trims are not turned off
+* Once the Lua Telemetry widget view layout is set to full screen, reboot the transmitter and the error should go away
 
-### Tips
+## Tips
 
 * If you have any issues, first make sure you're using the release version 2.2.2+ of OpenTX. There's some bugs in pre-release and release candidate versions that cause Lua Telemetry to crash
 * Between flights (before armed), long-press Enter/dial and select `Reset telemetry` to reset telemetry values
