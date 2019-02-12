@@ -1,6 +1,6 @@
 ## [Home](/iNavFlight/LuaTelemetry/wiki)
 
-## Information (Readme)
+## Information
 * [Features](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md#features)
 * [Requirements](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md#requirements)
 * [Suggested Sensors](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md#suggested-sensors)
