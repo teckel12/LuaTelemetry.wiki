@@ -1,5 +1,5 @@
 Lua Telemetry Wiki: [Home](https://github.com/iNavFlight/LuaTelemetry/wiki)
-| [Readme](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md)
+| [Download](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
 | [Installation](https://github.com/iNavFlight/LuaTelemetry/wiki/Installation)
 | [Upgrade](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade)
 | [Description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
