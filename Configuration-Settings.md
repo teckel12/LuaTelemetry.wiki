@@ -47,4 +47,4 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **GPS HDOP View** - View the GPS accuracy (HDOP) as a Graph or Decimal (default: Graph)
 * **GPS Warning** - GPS accuracy (HDOP) to trigger warning (default: > 3.5 HDOP [at least 1 bar])
 * **GPS Coordinates** - GPS coordinates as decimal or degrees/minutes format (default: Decimal)
-* **GPS** - Not a configuration option, shows the last GPS fix coordinates
+* **GPS** - Not a config option, shows the last GPS coordinates for lost model location
