@@ -23,17 +23,19 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **Battery Alert** - All battery alerts on, off or only critical alerts (default: All)
 * **Cell Low** - Cell voltage for low battery warning (default: 3.5V) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
 * **Cell Critical** - Cell voltage for battery critical warning (default: 3.4V) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
+* **Cell Calculation** - Voltage to calculate cell count, 4.3V for LiPo, 4.4V for LiHV (default: 4.3V)
 * **Fuel Unit** - Match to INAV CLI value `smartport_fuel_unit` (default: Percent) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
 * **Battery Capacity** - Set the battery capacity for Crossfire (default: 1500mAh)
 * **Fuel Low** - Fuel percentage for low battery warning (default: 30%) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
 * **Fuel Critical** - Fuel percentage for battery critical warning (default: 20%) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
-* **Altitude Alert** - Turn on or off the altitude alert (default: On)
+* **Altitude Alert** - Turn on/off the altitude alert (default: On)
 * **Max Altitude** - Altitude warning starts when over this value (default: 400' or 120m)
 * **Timer** - Show the automatic flight timer, timer1-3 or turn timer off (default: Auto)
 * **Tx Voltage** - Show transmitter voltage as graph and/or numerical value (default: Both or Graph)
-* **Rx Voltage** - Turn on or off the receiver voltage in the title (default: On)
+* **Rx Voltage** - Turn on/off the receiver voltage in the title (default: On)
 * **Variometer** - Vertical speed graph, voice notifications or off (default: Off)
 * **Vario Steps** - If Variometer is set to Voice, select the altitude steps (default: 10' or 10m)
+* **Altitude Graph** - Turn on/off altitude graph on Horus transmitters (default: Off)
 * **Voice Alerts** - All voice alerts on, off or only critical alerts (default: All)
 * **Feedback** - Turn beeper and/or haptic feedback for alerts on or off (default: All)
 * **RTH Feedback** - Return to home beeper and haptic feedback on or off (default: On)
