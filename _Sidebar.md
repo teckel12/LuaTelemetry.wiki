@@ -21,7 +21,7 @@
 * [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
 * [Support Issues](https://github.com/iNavFlight/LuaTelemetry/issues?q=is%3Aissue)
 * [Issue Template](https://github.com/iNavFlight/LuaTelemetry/wiki/Issue-Template)
-* [Support Chat https://github.com/iNavFlight/LuaTelemetry/wiki/Issue-Template
+* [Support Chat (Telegram)](https://t.me/luatelemetry)
 
 ## Other
 * [Upgrade to Development Build](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build)
