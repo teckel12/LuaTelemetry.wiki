@@ -1,7 +1,7 @@
-> If you've been directed here, it's because you opened an issue without providing the information needed to look into your problem. When opening an issue, select `Bug report` and follow the template and instructions provided that are needed to duplicate and solve your issue. The possible bug instructions look like the following:
+> If you've been directed here, it's because you opened an issue without providing the information needed to look into your problem. When opening an issue, select `[Possible bug](https://github.com/iNavFlight/LuaTelemetry/issues/new?template=Possible_bug.md)` and follow the template and instructions provided that are needed to duplicate and solve your issue. The possible bug instructions look like the following:
 
 ### Describe the bug
-A clear and concise description of what the bug is and specify the transmitter model (ie: X9D, X7)
+A clear and concise description of the bug and specify the transmitter model (ie: X9D, X7)
 
 ### To reproduce
 Steps to reproduce the behavior, example:
