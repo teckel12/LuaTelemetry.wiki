@@ -19,7 +19,7 @@
 
 #### Solution
 
-* Upgrade to the latest release v1.6.2+ which fixes these issues
+* Upgrade to the [latest release v1.6.2+](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build) which fixes these issues
 
 ## Tips
 
