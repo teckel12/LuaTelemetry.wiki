@@ -19,10 +19,7 @@
 
 #### Solution
 
-* Upgrade to the latest release v1.6.2+ which fixes this bug
-* Disabled is a generic error the Horus returns when a widget misbehaves in any way
-* Typically with Lua Telemetry, this error only happens during initial setup when the widget view layout isn't full screen or the top bar and sliders+trims are not turned off
-* Once the Lua Telemetry widget view layout is set to full screen, reboot the transmitter and the error should go away
+* Upgrade to the latest release v1.6.2+ which fixes these issues
 
 ## Tips
 
