@@ -14,6 +14,7 @@
 ## Information & Settings
 * [Screen Description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
 * [Configuration Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
+* [Global Preferences](https://github.com/iNavFlight/LuaTelemetry/wiki/Global-Preferences)
 * [Suggested Battery Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)
 * [Change Log - Release History](https://github.com/iNavFlight/LuaTelemetry/wiki/Change-Log)
 
