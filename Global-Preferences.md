@@ -1,4 +1,4 @@
-> **NOTE**: For Lua Telemetry v1.6.2+ only!  Please see the instructions on how to [upgrade to the development build](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build).
+> **Please Note**: For Lua Telemetry v1.6.2+ only!  Please see the instructions on how to [upgrade to the development build](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build).
 
 Global preferences are non-model specific settings that are defined by creating a `prefs.dat` file in the `SCRIPTS\TELEMETRY\iNav\cfg\` folder. Creating this file allows you to set certain features globally to your preference. It currently supports 3 settings (each a single digit, so 3 digits long). The 3 settings are as follows:
 
