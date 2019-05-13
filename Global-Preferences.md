@@ -1,3 +1,5 @@
+> For v1.6.2+ only
+
 Global preferences are non-model specific settings that are defined by creating a `prefs.dat` file in the `SCRIPTS\TELEMETRY\iNav\cfg\` folder. Creating this file allows you to set certain features globally to your preference. It currently supports 3 settings (each a single digit, so 3 digits long). The 3 settings are as follows:
 
 1. **Aircraft symbol (*Horus only*)**: 0 - 5 as shown below (default = 0)
