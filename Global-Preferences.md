@@ -1,4 +1,4 @@
-> **Please note**: Deprecated! Global preferences incorporated in refactor of config menu
+> **Please note**: Deprecated! Global preferences incorporated in config menu refactor
 
 
 ~~Global preferences are non-model specific settings that are defined by creating a `prefs.dat` file in the `SCRIPTS\TELEMETRY\iNav\cfg\` folder. Creating this file allows you to set certain features globally to your preference. It currently supports 3 settings (each a single digit, so 3 digits long). The 3 settings are as follows:~~
