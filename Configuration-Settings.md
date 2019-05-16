@@ -44,8 +44,8 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **AltHold Center FB** - Hepatic/audio feedback for Alt Hold center throttle position (default: Off)
 * **Speed Sensor** - Speed sensor to use, GPS or (if available) Pitot air speed (default: GPS)
 * **View Mode** - Classic, pilot, radar or altitude graph view modes (default: Classic)
-* **Aircraft Symbol** - Options 0 - 5 for Horus, see below for the aircraft symbol options (default: 0) [[link](#horus-aircraft-symbol-options)]
-* **Center Map Home** - Turn on/off centering of the home position on the radar map on Horus (default: off)
+* **Aircraft Symbol** - Options 0 - 5 on Horus, see below for options (default: 0) [[link](#horus-aircraft-symbol-options)]
+* **Center Map Home** - Turn on/off centering of the radar map home position on Horus (default: off)
 * **Orientation** - Launch-based or compass-based default orientation (default: Launch)
 * **GPS HDOP View** - View the GPS accuracy (HDOP) as a Graph or Decimal (default: Graph)
 * **GPS Warning** - GPS accuracy (HDOP) to trigger warning (default: > 3.5 HDOP [at least 1 bar])
