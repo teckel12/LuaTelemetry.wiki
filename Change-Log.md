@@ -1,13 +1,34 @@
 # Release History
-
 <!--
-## v1.6.0 - 01/21/2018
-* Adds Crossfire support (requires INAV v2.1.0)
+## v1.7.0 - ##/##/####
+* Logs altitude graph in background so changing views doesn't affect altitude graph
+* Refactored config options which saved a ton of memory
+* Horus: Total rewrite of artificial horizon and pitch ladder, faster and better looking
+* Horus: Optional roll indicator at top of attitude indicator
+* Horus: 5 different aircraft symbols on attitude indicator (preview in config menu)
+* Added support for [Jumper T16](https://www.jumper.xyz/) transmitter (operates just like Horus)
+* Resolved bug that caused RSSI to always show 99dB on pilot, radar and altitude views
+* Resolved bug that caused low voltage voice warning to occur too often if voltage was erratic
+* Horus: Resolved bug which caused disabled message to appear
+* Report when GPS lock is lost, not sure when this was mistakenly removed
+* Style changes to variometer on Horus and on Taranis pilot, map, and altitude views
+* Cleaned up distance, altitude and GPS coordinates data below altitude graph on Q X7
+-->
+## v1.6.1 - 03/29/2019
+* Added new option for altitude graph (additional view on Taranis / map overlay on Horus)
+* Config option to set max cell voltage for calculating cell count (primary use: LiHV batteries)
+* Horus: Fix display bug that caused disabled error
+* Horus: Further optimized view for faster rendering
+* Crossfire: Better fuel percentage estimation when battery isn't full
+* Update language files for new config menu options
+
+## v1.6.0 - 01/21/2019
+* Adds Crossfire support (requires INAV v2.1.0 or later)
 * Horus: Enhanced display speed (up to 40% faster)
 * Horus: Script variables initialize on flight/telemetry reset
--->
+* Compatible with Betaflight using FrSky X or R9 series receivers (with reduced functionality) and TBS Crossfire support with Betaflight 4.0+
 
-## v1.5.1 - 01/04/2018
+## v1.5.1 - 01/04/2019
 * Fixed draw error and HDOP graph on Q X7
 * Fixed setting `View Mode` and `GPS HDOP View` on Taranis
 * Restore color options fixed on Horus widget
