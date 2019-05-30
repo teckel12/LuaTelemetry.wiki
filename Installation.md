@@ -33,7 +33,7 @@ Don't be too concerned about the length of these instructions. The first two sec
         1. In model setup, page to `DISPLAY`
         1. Set desired screen to `Script`
         1. Select `iNav`
-    * Horus:
+    * Horus/Jumper T16:
         1. Long-press `TELE` to access the user interface/views layout
         1. Select the desired view (or create a new one)
         1. Make `Layout` full screen, turn off `Top bar` and `Sliders+Trims`
@@ -48,7 +48,7 @@ Don't be too concerned about the length of these instructions. The first two sec
 * Taranis:
     1. From the main screen on your transmitter, long-press `Page` (down d-pad on X-Lite)
     1. If Lua Telemetry isn't on your first page, short-press `Page` to the Lua Telemetry screen
-* Horus:
+* Horus/Jumper T16:
     1. From the main screen on your transmitter, press `PgUp/Dn` to the Lua Telemetry view
 * [Screen Description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
 * [Configuration Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
