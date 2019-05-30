@@ -1,6 +1,6 @@
 ## INAV Lua Telemetry Flight Status for Taranis/Horus/Jumper T16 Transmitters
 
-### FrSky SmartPort(S.Port), D-series, F.Port & TBS Crossfire on Taranis & Horus
+### FrSky SmartPort(S.Port), D-series, F.Port & TBS Crossfire on Taranis, Horus & Jumper T16
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavQX7.png "Classic view on Q X7 and X-Lite")&nbsp;&nbsp;
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavX9D.png "Classic view on Taranis X9D, X9D+ and X9E")
