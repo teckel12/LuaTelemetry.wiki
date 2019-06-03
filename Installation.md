@@ -43,7 +43,7 @@ Don't be too concerned about the length of these instructions. The first two sec
         1. Optionally (while still selecting the `iNAV` script), long-press `Enter`, select `Widget settings` where you can enable `Restore` (to restore your theme's colors) and set your theme's `Text` color and `Warning` color
 1. Press `EXIT` or `RTN` several times to exit
 
-### Using Lua Telemetry
+### Running Lua Telemetry
 
 * Taranis:
     1. From the main screen on your transmitter, long-press `Page` (down d-pad on X-Lite)
