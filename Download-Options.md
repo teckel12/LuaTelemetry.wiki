@@ -1,4 +1,4 @@
-When [downloading INAV Lua Telemetry](https://github.com/iNavFlight/LuaTelemetry/releases/latest), you may notice there's several different download options at the bottom of the release.  Following are descriptions of each download option:
+When downloading [INAV Lua Telemetry](https://github.com/iNavFlight/LuaTelemetry/releases/latest), you may notice there's several different download options at the bottom of the release.  Following are descriptions of each download option:
 
 * **LuaTelemetry-Horus-en.zip** - Horus transmitters with English sound files only
 * **LuaTelemetry-Horus.zip** - Horus transmitters with sound files for all supported languages
