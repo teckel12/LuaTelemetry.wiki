@@ -8,4 +8,4 @@ When [downloading INAV Lua Telemetry](https://github.com/iNavFlight/LuaTelemetry
 * **Source code** (zip) - ZIP compressed source code for this release - *not for transmitter install*
 * **Source code** (tar.gz) - Tarball format source code for this release - *not for transmitter install*
 
-If you just want to install without thinking about it, download and install the [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/download/latest/LuaTelemetry.zip) file.  That download includes everything and will work on both Taranis and Horus in any language. The other download options are available to save a bit of SD card space on the transmitter and to keep the install clean of unneeded files.
+If you just want to install without thinking about it, download and install the [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest/download/LuaTelemetry.zip) file.  That download includes everything and will work on both Taranis and Horus in any language. The other download options are available to save a bit of SD card space on the transmitter and to keep the install clean of unneeded files.
