@@ -5,7 +5,6 @@
 * [Requirements](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md#requirements)
 * [Suggested Sensors](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md#suggested-sensors)
 * [Notes](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md#notes)
-* [Special Thanks](https://github.com/iNavFlight/LuaTelemetry/blob/master/README.md#special-thanks)
 
 ## Setup
 * [Download Latest Release](https://github.com/iNavFlight/LuaTelemetry/releases/latest)
