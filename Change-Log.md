@@ -1,19 +1,18 @@
 # Release History
-<!--
-## v1.7.0 - ##/##/####
-* Logs altitude graph in background so changing views doesn't affect altitude graph
+## v1.7.0 - 06/03/2019
+* Logs altitude graph in background so changing views doesn't halt altitude graph
 * Refactored config options which saved a ton of memory
-* Horus: Total rewrite of artificial horizon and pitch ladder, faster and better looking
+* Total rewrite of artificial horizon and pitch ladder, faster and better looking
 * Horus: Optional roll indicator at top of attitude indicator
 * Horus: 5 different aircraft symbols on attitude indicator (preview in config menu)
 * Added support for [Jumper T16](https://www.jumper.xyz/) transmitter (operates just like Horus)
 * Resolved bug that caused RSSI to always show 99dB on pilot, radar and altitude views
-* Resolved bug that caused low voltage voice warning to occur too often if voltage was erratic
-* Horus: Resolved bug which caused disabled message to appear
+* Resolved bug that caused low voltage voice warning to occur too often if voltage was erratic 
+* Horus: Resolved bug which caused `disabled` message to appear
 * Report when GPS lock is lost, not sure when this was mistakenly removed
 * Style changes to variometer on Horus and on Taranis pilot, map, and altitude views
-* Cleaned up distance, altitude and GPS coordinates data below altitude graph on Q X7
--->
+* Q X7: Cleaned up distance, altitude and GPS coordinate data below altitude graph
+
 ## v1.6.1 - 03/29/2019
 * Added new option for altitude graph (additional view on Taranis / map overlay on Horus)
 * Config option to set max cell voltage for calculating cell count (primary use: LiHV batteries)
