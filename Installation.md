@@ -27,6 +27,7 @@ Don't be too concerned about the length of these instructions. The first two sec
 
 ### Install/Setup Lua Telemetry on Transmitter
 
+1. Be sure the OpenTX firmware on your transmitter [includes the `luac` build option](https://youtu.be/nYeB0IXT-10?t=283)
 1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
 1. Copy the contents of the ZIP file (`SCRIPTS` and `WIDGETS` folders) to the transmitter's SD card's root
     * Taranis:
