@@ -52,6 +52,7 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **GPS HDOP View** - View the GPS accuracy (HDOP) as a Graph or Decimal (default: Graph)
 * **GPS Warning** - GPS accuracy (HDOP) to trigger warning (default: > 3.5 HDOP [at least 1 bar])
 * **GPS** - GPS coordinates as decimal or degrees/minutes format (default: Decimal)
+* **Playback Log** - Playback telemetry log files (latest 5 logs from the last 2 weeks) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Playback-Telemetry-Log-Files)]
 
 ### Horus aircraft symbol options
 
