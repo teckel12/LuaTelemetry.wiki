@@ -16,8 +16,7 @@
 * [Screen Description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
 * [Configuration Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
 * [Suggested Battery Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)
-* [Playback Telemetry Log Files](https://github.com/iNavFlight/LuaTelemetry/wiki/Playback-Telemetry-Log-Files)
-* [Change Log - Release History](https://github.com/iNavFlight/LuaTelemetry/wiki/Change-Log)
+* [Playback Telemetry Logs](https://github.com/iNavFlight/LuaTelemetry/wiki/Playback-Telemetry-Log-Files)
 
 ## Support
 * [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
@@ -27,6 +26,7 @@
 
 ## Other
 * [Upgrade to Development Build](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build)
+* [Release History](https://github.com/iNavFlight/LuaTelemetry/wiki/Change-Log)
 * [Multilingual Support](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
 * [Special Thanks](https://github.com/iNavFlight/LuaTelemetry/tree/development#special-thanks)
 * [License](https://github.com/iNavFlight/LuaTelemetry/blob/master/LICENSE)
