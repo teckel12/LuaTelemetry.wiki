@@ -1,4 +1,21 @@
 # Release History
+## v1.7.1 - 06/29/2019
+- Uses "flat earth" algebra for faster orientation/distance calculation
+- Crossfire on Horus: Option for flight path vector indicator
+- Crossfire: Resolved default orientation bug
+- Horus: Nice 15% speedup 
+- Horus: Show satellite and HDOP (on S.Port) on config menu
+- Horus: Changes to the config menu controls
+- Horus: Trim 6 can be used while flying to switch between launch and compass-based orientation
+- Horus: Added alternative location for speed and altitude units when certain options are enabled
+- Horus: Distance value in radar always shows current distance (doesn't change when min/max is being viewed)
+- Crossfire: Show total current drawn after flight when min/max is selected even if fuel % is usually shown
+- Crossfire: Slightly better audio messages when exiting RTH
+- Moved some things around and made a few functions to reduce memory usage
+- Simplified things by using getRSSI() for both S.Port and Crossfire
+- X9D: Altitude graph inverted so altitude values are grey and minute markers are dotted black
+- Added automatic development mode for testing
+
 ## v1.7.0 - 06/03/2019
 * Logs altitude graph in background so changing views doesn't halt altitude graph
 * Refactored config options which saved a ton of memory
