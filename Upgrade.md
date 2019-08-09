@@ -3,6 +3,8 @@ If you're already running Lua Telemetry, you can quickly upgrade to the latest r
 1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
 1. Copy the contents of the ZIP file (`SCRIPTS` and `WIDGETS` folders) to the transmitter's SD card's root
 
+![](http://www.leethost.com/link_pics/master.png)
+
 And you're ready to go!
 
 > **Note:** If using pilot, radar or Horus view, INAV v2.0.0+ and FrSky telemetry, `set frsky_pitch_roll = ON` in CLI settings and search for new telemetry sensors for accurate attitude display and pitch angle
