@@ -1,4 +1,18 @@
 # Release History
+## v1.7.2 - 08/25/2019
+- [Playback log files](https://github.com/iNavFlight/LuaTelemetry/wiki/Playback-Telemetry-Log-Files) (may run out of memory on Taranis)
+- Runs without luac or lua build options (broke in v1.7.1)
+- Refactored code for higher speed and reduced memory usage
+- Fix for french translation of OpenTX with the `RxBt` sensor labeled `BtRx`
+- Crossfire: Add vertical speed option
+- Crossfire: Fix for Q X7 Tx battery options
+- Crossfire: Fix distance calculation errors
+- Crossfire: Resolved edge-case yaw issue due to Crossfire rollover bug
+- Horus: Home indicator now shows as a HUD indicator instead of a simple direction icon
+- Horus: Uses vertical speed (if available) for better vertical placement of flight path vector icon
+- Horus: Adds flight path vector support to S.Port/F.Port TELEMETRY (will require a yet to be released version of INAV) 
+- Detect X9 Lite transmitter correctly
+
 ## v1.7.1 - 06/29/2019
 - Uses "flat earth" algebra for faster orientation/distance calculation
 - Crossfire on Horus: Option for flight path vector indicator
