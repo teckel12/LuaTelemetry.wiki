@@ -1,7 +1,7 @@
 > If you've been directed here, it's because you opened an issue without providing the information needed to look into your problem. When opening an issue, select `Possible bug`, `Feature request` or `Question` and follow the template and instructions provided that are needed to duplicate and solve your issue. The possible bug instructions look like the following:
 
 ### Describe the bug
-A clear and concise description of the bug and specify the transmitter model (ie: X9D, X7)
+A clear and concise description of the bug and specify the transmitter model (ie: X9D, X7, Horus X10S), telemetry protocol (ie: FrSky S.Port, Crossfire), receiver model and any other important hardware details.
 
 ### To reproduce
 Steps to reproduce the behavior, example:
