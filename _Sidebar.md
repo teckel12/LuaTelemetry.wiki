@@ -25,7 +25,7 @@
 * [Support Chat (Telegram)](https://t.me/luatelemetry)
 
 ## Other
-* [Upgrade to Development Build](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build)
+* [Upgrade to Development](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade-to-Development-Build)
 * [Release History](https://github.com/iNavFlight/LuaTelemetry/wiki/Change-Log)
 * [Multilingual Support](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
 * [Special Thanks](https://github.com/iNavFlight/LuaTelemetry/tree/development#special-thanks)
