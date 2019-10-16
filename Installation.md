@@ -8,10 +8,11 @@ Don't be too concerned about the length of these instructions. The first two sec
 
 1. Setup SmartPort(S.Port), F.Port, D-series, or Crossfire telemetry to send to your transmitter: [INAV telemetry docs](https://github.com/iNavFlight/inav/blob/master/docs/Telemetry.md)
 1. FrSky receivers (skip for TBS Crossfire):
-    1. If you have an current sensor, in CLI settings set `battery_capacity` to the mAh you want to draw from your battery
-    1. Set the fuel unit to output the percent:
-        * If running INAV v1.9.0+: `set smartport_fuel_unit = PERCENT` in CLI settings
-        * If running INAV previous to v1.9.0: `set smartport_fuel_percent = ON` in CLI settings
+    1. If you have an current sensor and want to show fuel percent remaining:
+        * `set smartport_fuel_unit = PERCENT`
+        * Set `battery_capacity` to the mAh you want to draw from your battery
+    1. If instead you want to show the current sensor's mAh:
+        * `set smartport_fuel_unit = MAH`
     1. With INAV v2.0.0+, `set frsky_pitch_roll = ON` in CLI settings for accurate attitude display and pitch angle
 
 ### Add Telemetry Sensors to Transmitter
@@ -24,6 +25,7 @@ Don't be too concerned about the length of these instructions. The first two sec
         * Telemetry sensor `0430` (or `0008` with D-series receivers) can be changed to `Ptch`
         * Telemetry sensor `0440` (or `0020` with D-series receivers) can be changed to `Roll`
     1. **Don't** change `Tmp1` or `Tmp2` from Celsius to Fahrenheit! They're not temps (used for flight modes and GPS info)
+    1. If you don't have a current sensor, you can optionally delete or rename the `Fuel` sensor so it doesn't show in Lua Telemetry
 
 ### Install/Setup Lua Telemetry on Transmitter
 
