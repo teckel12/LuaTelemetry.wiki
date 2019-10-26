@@ -43,7 +43,14 @@ Don't be too concerned about the length of these instructions. The first two sec
         1. Press `Enter` till a menu appears and select `Select widget`
         1. Scroll to the `iNav` widget and press `Enter`
         1. Optionally (while still selecting the `iNAV` script), long-press `Enter`, select `Widget settings` where you can enable `Restore` (to restore your theme's colors) and set your theme's `Text` color and `Warning` color
-1. Press `EXIT` or `RTN` several times to exit
+    * Nirvana NV14:
+        1. Press the Widgets icon
+        1. Select the desired view
+        1. Change the layout to full screen
+        1. Uncheck all boxes
+        1. Select `Setup widgets`, tap the screen and select `iNAV`
+        1. Optionally, you can enable `Restore` (to restore your theme's colors) and set your theme's `Text` color and `Warning` color
+1. Press `EXIT` or `RTN` several times to exit (back icon on Nirvana) 
 
 ### Running Lua Telemetry
 
