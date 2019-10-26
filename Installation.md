@@ -59,6 +59,8 @@ Don't be too concerned about the length of these instructions. The first two sec
     1. If Lua Telemetry isn't on your first page, short-press `Page` to the Lua Telemetry screen
 * Horus/Jumper T16:
     1. From the main screen on your transmitter, press `PgUp/Dn` to the Lua Telemetry view
+* Nirvana NV14:
+    1. From the main screen, swipe left to slide to the Lua Telemetry view
 * [Screen Description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
 * [Configuration Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
 * [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
