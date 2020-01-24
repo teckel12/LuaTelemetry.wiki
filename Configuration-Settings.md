@@ -1,4 +1,4 @@
-### Taranis
+### Taranis / T16
 
 Press the `Menu` button (`Shift` on X-Lite) to display the configuration options menu:
 
