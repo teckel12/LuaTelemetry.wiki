@@ -54,6 +54,6 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **GPS** - GPS coordinates as decimal or degrees/minutes format (default: Decimal)
 * **Playback Log** - Playback telemetry log files (latest 5 logs from the last 2 weeks) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Playback-Telemetry-Log-Files)]
 
-### Horus aircraft symbol options
+### Horus/Jumper T16 aircraft symbol options
 
 ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/AircraftSymbols.png "Horus aircraft symbols")
