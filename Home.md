@@ -1,3 +1,13 @@
+# This wiki is depricated, docs moved here: https://luatelemetry.readthedocs.io/en/latest/
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+---
+
 ## INAV Lua Telemetry Flight Status for Taranis/Horus/Jumper<!--/Nirvana--> Transmitters
 
 ### FrSky SmartPort(S.Port), D-series, F.Port & TBS Crossfire on Taranis, Horus & Jumper<!--, Jumper & Nirvana -->
