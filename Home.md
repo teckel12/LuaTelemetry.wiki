@@ -1,4 +1,4 @@
-# This wiki is depricated, docs moved here: https://luatelemetry.readthedocs.io/en/latest/
+# This wiki is deprecated, docs moved here: https://luatelemetry.readthedocs.io/en/latest/
 .  
 .  
 .  
