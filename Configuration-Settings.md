@@ -11,23 +11,23 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * Must be unarmed to access the config menu when running as a widget
 * Use the following (mode 2) stick controls to navigate the config menu:
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavConfigHorus.png "Horus config menu")
+![sample](https://github.com/iNavFlight/teckel12/blob/master/assets/iNavConfigHorus.png "Horus config menu")
 
 ### Configuration menu options
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/master/assets/iNavConfig.png "Configuration menu")
+![sample](https://github.com/iNavFlight/teckel12/blob/master/assets/iNavConfig.png "Configuration menu")
 
 > Options without selections have either been disabled by another option setting or are not available on your transmitter or telemetry protocol.
 
 * **Battery View** - Total battery voltage / Cell voltage average (default: Total)
 * **Battery Alert** - All battery alerts on, off or only critical alerts (default: All)
-* **Cell Low** - Cell voltage for low battery warning (default: 3.5V) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
-* **Cell Critical** - Cell voltage for battery critical warning (default: 3.4V) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
+* **Cell Low** - Cell voltage for low battery warning (default: 3.5V) [[help](https://github.com/teckel12/LuaTelemetry/wiki/Suggested-Battery-Settings)]
+* **Cell Critical** - Cell voltage for battery critical warning (default: 3.4V) [[help](https://github.com/teckel12/LuaTelemetry/wiki/Suggested-Battery-Settings)]
 * **Cell Calculation** - Voltage to calculate cell count, 4.3V for LiPo, 4.4V for LiHV (default: 4.3V)
-* **Fuel Unit** - Match to INAV CLI value `smartport_fuel_unit` (default: Percent) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
+* **Fuel Unit** - Match to INAV CLI value `smartport_fuel_unit` (default: Percent) [[help](https://github.com/teckel12/LuaTelemetry/wiki/Suggested-Battery-Settings)]
 * **Battery Capacity** - Set the battery capacity for Crossfire (default: 1500mAh)
-* **Fuel Low** - Fuel percentage for low battery warning (default: 30%) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
-* **Fuel Critical** - Fuel percentage for battery critical warning (default: 20%) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Suggested-Battery-Settings)]
+* **Fuel Low** - Fuel percentage for low battery warning (default: 30%) [[help](https://github.com/teckel12/LuaTelemetry/wiki/Suggested-Battery-Settings)]
+* **Fuel Critical** - Fuel percentage for battery critical warning (default: 20%) [[help](https://github.com/teckel12/LuaTelemetry/wiki/Suggested-Battery-Settings)]
 * **Altitude Alert** - Turn on/off the altitude alert (default: On)
 * **Max Altitude** - Altitude warning starts when over this value (default: 400' or 120m)
 * **Timer** - Show the automatic flight timer, timer1, timer2 or turn timer off (default: Auto)
@@ -52,8 +52,8 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * **GPS HDOP View** - View the GPS accuracy (HDOP) as a Graph or Decimal (default: Graph)
 * **GPS Warning** - GPS accuracy (HDOP) to trigger warning (default: > 3.5 HDOP [at least 1 bar])
 * **GPS** - GPS coordinates as decimal or degrees/minutes format (default: Decimal)
-* **Playback Log** - Playback telemetry log files (latest 5 logs from the last 2 weeks) [[help](https://github.com/iNavFlight/LuaTelemetry/wiki/Playback-Telemetry-Log-Files)]
+* **Playback Log** - Playback telemetry log files (latest 5 logs from the last 2 weeks) [[help](https://github.com/teckel12/LuaTelemetry/wiki/Playback-Telemetry-Log-Files)]
 
 ### Horus/Jumper T16 aircraft symbol options
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/AircraftSymbols.png "Horus aircraft symbols")
+![sample](https://github.com/teckel12/LuaTelemetry/blob/development/assets/AircraftSymbols.png "Horus aircraft symbols")
