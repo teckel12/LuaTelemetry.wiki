@@ -11,11 +11,11 @@ Press the `Menu` button (`Shift` on X-Lite) to display the configuration options
 * Must be unarmed to access the config menu when running as a widget
 * Use the following (mode 2) stick controls to navigate the config menu:
 
-![sample](https://github.com/iNavFlight/teckel12/blob/master/assets/iNavConfigHorus.png "Horus config menu")
+![sample](https://github.com/teckel12/LuaTelemetry/blob/development/assets/iNavConfigHorus.png "Horus config menu")
 
 ### Configuration menu options
 
-![sample](https://github.com/iNavFlight/teckel12/blob/master/assets/iNavConfig.png "Configuration menu")
+![sample](https://github.com/teckel12/LuaTelemetry/blob/development/assets/iNavConfig.png "Configuration menu")
 
 > Options without selections have either been disabled by another option setting or are not available on your transmitter or telemetry protocol.
 
