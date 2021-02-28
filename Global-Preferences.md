@@ -5,7 +5,7 @@
 
 1. ~~**Aircraft symbol (*Horus only*)**: 0 - 5 as shown below (default = 0)~~
 
-   ![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/AircraftSymbols.png "Horus aircraft symbols")
+   ![sample](https://github.com/teckel12/LuaTelemetry/blob/development/assets/AircraftSymbols.png "Horus aircraft symbols")
 
 2. ~~**Radar home position (*Horus only*)**: 0 = Adjust to fit (default), 1 = Fixed in center~~
 3. ~~**Default orientation**: 0 = Launch/pilot-based (default), 1 = Compass-based~~
