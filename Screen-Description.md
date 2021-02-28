@@ -1,7 +1,7 @@
 ### Getting Started
 
 * From transmitter's main screen, long hold the `Page` button (down d-pad on X-Lite) to show custom screens, short press `Page` to the iNav screen
-* If you get a `not enough memory` error when starting Lua Telemetry, please see the [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems) wiki
+* If you get a `not enough memory` error when starting Lua Telemetry, please see the [Tips & Common Problems](https://github.com/teckel12/LuaTelemetry/wiki/Tips-&-Common-Problems) wiki
 
 ### General Information
 
@@ -14,8 +14,8 @@
 
 ### Classic View
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavKey.png "Classic view screen description")
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavKeyX9D.png "Classic view screen description for X9D")
+![sample](https://github.com/teckel12/LuaTelemetry/blob/development/assets/iNavKey.png "Classic view screen description")
+![sample](https://github.com/teckel12/LuaTelemetry/blob/development/assets/iNavKeyX9D.png "Classic view screen description for X9D")
 
 * To flip between compass-based direction and launch/pilot-based orientation and location, use the dial or +/- buttons
 * The launch/pilot-based orientation view is useful if model orientation is unknown
@@ -23,12 +23,12 @@
 
 ### Pilot (Glass Cockpit) View
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavPilotKey.png "Pilot view screen description")&nbsp;&nbsp;
+![sample](https://github.com/teckel12/LuaTelemetry/blob/development/assets/iNavPilotKey.png "Pilot view screen description")&nbsp;&nbsp;
 
 
 ### Radar (Map) View
 
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavQX7radarKey.png "Radar view screen description")&nbsp;&nbsp;
-![sample](https://github.com/iNavFlight/LuaTelemetry/blob/development/assets/iNavX9DradarKey.png "Radar view screen description for X9D")
+![sample](https://github.com/teckel12/LuaTelemetry/blob/development/assets/iNavQX7radarKey.png "Radar view screen description")&nbsp;&nbsp;
+![sample](https://github.com/teckel12/LuaTelemetry/blob/development/assets/iNavX9DradarKey.png "Radar view screen description for X9D")
 
 * To flip between compass-based and launch/pilot-based orientation and radar, use the dial or +/- buttons
