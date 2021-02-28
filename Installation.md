@@ -1,6 +1,6 @@
 ### Introduction
 
-> **Note:** To upgrade from a previous version, see the (_**much**_ shorter) [upgrade instructions](https://github.com/iNavFlight/LuaTelemetry/wiki/Upgrade)
+> **Note:** To upgrade from a previous version, see the (_**much**_ shorter) [upgrade instructions](https://github.com/teckel12/LuaTelemetry/wiki/Upgrade)
 
 Don't be too concerned about the length of these instructions. The first two sections are about setting up telemetry in INAV and your transmitter, which for most is already completed.  Also, the instructions are for multiple transmitters, telemetry protocols and I've tried to be very descriptive so even a novice could follow along. Therefore, it's a bit verbose but proceeds quickly, I promise.
 
@@ -29,7 +29,7 @@ Don't be too concerned about the length of these instructions. The first two sec
 
 ### Install/Setup Lua Telemetry on Transmitter
 
-1. Download the latest [LuaTelemetry.zip](https://github.com/iNavFlight/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
+1. Download the latest [LuaTelemetry.zip](https://github.com/teckel12/LuaTelemetry/releases/latest) file (Note: **NOT** the source code)
 1. Copy the contents of the ZIP file (`SCRIPTS` and `WIDGETS` folders) to the transmitter's SD card's root
     * Taranis:
         1. In model setup, page to `DISPLAY`
@@ -59,6 +59,6 @@ Don't be too concerned about the length of these instructions. The first two sec
     1. If Lua Telemetry isn't on your first page, short-press `Page` to the Lua Telemetry screen
 * Horus/Jumper T16/Nirvava NV14:
     1. From the main screen on your transmitter, press `PgUp/Dn` (swipe left on Nirvana) to the Lua Telemetry view
-* [Screen Description](https://github.com/iNavFlight/LuaTelemetry/wiki/Screen-Description)
-* [Configuration Settings](https://github.com/iNavFlight/LuaTelemetry/wiki/Configuration-Settings)
-* [Tips & Common Problems](https://github.com/iNavFlight/LuaTelemetry/wiki/Tips-&-Common-Problems)
+* [Screen Description](https://github.com/teckel12/LuaTelemetry/wiki/Screen-Description)
+* [Configuration Settings](https://github.com/teckel12/LuaTelemetry/wiki/Configuration-Settings)
+* [Tips & Common Problems](https://github.com/teckel12/LuaTelemetry/wiki/Tips-&-Common-Problems)
