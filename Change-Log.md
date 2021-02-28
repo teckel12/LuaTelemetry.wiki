@@ -1,4 +1,19 @@
 # Release History
+## v1.7.5 - 02/28/2021
+- Resolve Crossfire airmode arm status
+- Moved to new home: https://github.com/teckel12/LuaTelemetry
+
+## v1.7.4 - 02/19/2021
+- Support languages which are not included in OpenTX
+- Adds Russian and Romanian languages: [Instructions](https://github.com/teckel12/LuaTelemetry/wiki/Multilingual-Support#how-to-select-language-not-supported-by-opentx-russianromanian)
+
+## v1.7.3 - 02/18/2021
+- Adds support for FLYSKY Nirvana NV-16 transmitter
+- Adds support for X9D+ 2019 edition
+- Small adjustment for OpenTX 2.3 compatibility
+- Refactored many things for faster speed and reducing memory used
+- Crossfire: Satellite count sanity check
+
 ## v1.7.2 - 08/25/2019
 - [Playback log files](https://github.com/iNavFlight/LuaTelemetry/wiki/Playback-Telemetry-Log-Files) (may run out of memory on Taranis)
 - Runs without luac or lua build options (broke in v1.7.1)
