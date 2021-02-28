@@ -15,7 +15,7 @@
 - Crossfire: Satellite count sanity check
 
 ## v1.7.2 - 08/25/2019
-- [Playback log files](https://github.com/iNavFlight/LuaTelemetry/wiki/Playback-Telemetry-Log-Files) (may run out of memory on Taranis)
+- [Playback log files](https://github.com/teckel12/LuaTelemetry/wiki/Playback-Telemetry-Log-Files) (may run out of memory on Taranis)
 - Runs without luac or lua build options (broke in v1.7.1)
 - Refactored code for higher speed and reduced memory usage
 - Fix for french translation of OpenTX with the `RxBt` sensor labeled `BtRx`
@@ -88,7 +88,7 @@
 ## v1.4.3 - 11/13/2018
 * Added French language voice files, modes and config menu (thanks @d00bld0ze)
 * Added Spanish language voice files, modes and config menu (thanks @fmartinezo)
-	* [Other language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
+	* [Other language submissions encouraged!](https://github.com/teckel12/LuaTelemetry/wiki/Multilingual-Support)
 * Instead of a single configuration shared by all models, it now uses a unique configuration for each model (be sure folder `\SCRIPTS\TELEMETRY\iNav\cfg` exists on the transmitter's SD card)
 * Radar view UI tweaks
 * Pitch added to QX7 display on radar view
@@ -101,7 +101,7 @@
 ## v1.4.2 - 09/28/2018
 
 * New radar view shows model in relationship to home position, can be displayed either as launch/pilot-based or compass-based orientation
-* Added German language voice files, modes and config menu (thanks @Peschi90). [Other language submissions encouraged!](https://github.com/iNavFlight/LuaTelemetry/wiki/Multilingual-Support)
+* Added German language voice files, modes and config menu (thanks @Peschi90). [Other language submissions encouraged!](https://github.com/teckel12/LuaTelemetry/wiki/Multilingual-Support)
 * New feature gives feedback when altitude hold is activated and throttle position is in neutral hover position (vibrate when entering neutral hover position and beep when exiting)
 * Cycle through views by short-pressing `Enter`
 * Config menu now works with X9E transmitter
