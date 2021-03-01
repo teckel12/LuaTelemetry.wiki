@@ -20,6 +20,7 @@
 
 ## Support
 * [Tips & Common Problems](https://github.com/teckel12/LuaTelemetry/wiki/Tips-&-Common-Problems)
+* [Discussions](https://github.com/teckel12/LuaTelemetry/discussions)
 * [Support Issues](https://github.com/teckel12/LuaTelemetry/issues?q=is%3Aissue)
 * [Issue Template](https://github.com/teckel12/LuaTelemetry/wiki/Issue-Template)
 * [Support Chat (Telegram)](https://t.me/luatelemetry)
